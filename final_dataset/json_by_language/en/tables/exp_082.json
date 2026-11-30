@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_082",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Technology",
+  "title": "Technology - Statistics",
+  "image_filename": "exp_082.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        304,
+        "62%"
+      ],
+      [
+        "Health",
+        581,
+        "95%"
+      ],
+      [
+        "Energy",
+        25,
+        "68%"
+      ],
+      [
+        "Transport",
+        201,
+        "47%"
+      ],
+      [
+        "Agriculture",
+        80,
+        "65%"
+      ],
+      [
+        "Technology",
+        446,
+        "55%"
+      ]
+    ]
+  }
+}

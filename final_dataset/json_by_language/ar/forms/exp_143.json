@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_143",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "الأعمال",
+  "title": "الأعمال - استمارة",
+  "image_filename": "exp_143.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "أحمد محمد"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_185@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_185"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/03/05"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "79%"
+      }
+    ]
+  }
+}

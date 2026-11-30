@@ -1,0 +1,27 @@
+{
+  "sample_id": "pilot_018",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Industrial Production",
+  "title": "Study and Results Relationship",
+  "image_filename": "pilot_018.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      43,
+      35,
+      77,
+      62,
+      50
+    ]
+  }
+}

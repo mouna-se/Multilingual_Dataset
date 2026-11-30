@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_134",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Commerce",
+  "title": "Commerce - Statistiques",
+  "image_filename": "exp_134.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        50,
+        "98%"
+      ],
+      [
+        "Santé",
+        76,
+        "69%"
+      ],
+      [
+        "Énergie",
+        805,
+        "85%"
+      ],
+      [
+        "Transport",
+        248,
+        "65%"
+      ],
+      [
+        "Agriculture",
+        816,
+        "85%"
+      ],
+      [
+        "Technologie",
+        133,
+        "86%"
+      ]
+    ]
+  }
+}

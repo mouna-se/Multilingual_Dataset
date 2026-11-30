@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_274",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Scientific Research",
+  "title": "Scientific Research - Statistics",
+  "image_filename": "exp_274.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        47,
+        "96%"
+      ],
+      [
+        "Health",
+        845,
+        "45%"
+      ],
+      [
+        "Energy",
+        901,
+        "97%"
+      ],
+      [
+        "Transport",
+        33,
+        "99%"
+      ],
+      [
+        "Agriculture",
+        850,
+        "59%"
+      ],
+      [
+        "Technology",
+        346,
+        "60%"
+      ]
+    ]
+  }
+}

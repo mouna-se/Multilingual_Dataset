@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_015",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Énergie",
+  "title": "Énergie - Statistiques",
+  "image_filename": "exp_015.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        63,
+        "77%"
+      ],
+      [
+        "Santé",
+        396,
+        "65%"
+      ],
+      [
+        "Énergie",
+        623,
+        "75%"
+      ],
+      [
+        "Transport",
+        639,
+        "63%"
+      ],
+      [
+        "Agriculture",
+        39,
+        "72%"
+      ],
+      [
+        "Technologie",
+        250,
+        "85%"
+      ]
+    ]
+  }
+}

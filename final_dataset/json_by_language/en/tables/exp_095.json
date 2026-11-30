@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_095",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Tourism",
+  "title": "Tourism - Statistics",
+  "image_filename": "exp_095.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        94,
+        "76%"
+      ],
+      [
+        "Health",
+        205,
+        "67%"
+      ],
+      [
+        "Energy",
+        439,
+        "45%"
+      ],
+      [
+        "Transport",
+        353,
+        "97%"
+      ],
+      [
+        "Agriculture",
+        217,
+        "70%"
+      ],
+      [
+        "Technology",
+        256,
+        "77%"
+      ]
+    ]
+  }
+}

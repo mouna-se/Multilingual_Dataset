@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_278",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Education",
+  "title": "Education - Data Analysis",
+  "image_filename": "exp_278.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      77,
+      85,
+      100,
+      31,
+      76
+    ],
+    "x_values": [
+      70,
+      42,
+      14,
+      54,
+      35,
+      12,
+      96,
+      66
+    ],
+    "y_values": [
+      101,
+      70,
+      132,
+      53,
+      137,
+      133,
+      71,
+      137
+    ]
+  }
+}

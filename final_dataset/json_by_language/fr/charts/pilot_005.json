@@ -1,0 +1,27 @@
+{
+  "sample_id": "pilot_005",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Environnement",
+  "title": "Répartition des clients",
+  "image_filename": "pilot_005.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      99,
+      52,
+      65,
+      87,
+      23
+    ]
+  }
+}

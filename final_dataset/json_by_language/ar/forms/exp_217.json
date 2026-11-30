@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_217",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "الرياضة",
+  "title": "الرياضة - استمارة",
+  "image_filename": "exp_217.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "أحمد محمد"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_259@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_259"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/09/03"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "87%"
+      }
+    ]
+  }
+}

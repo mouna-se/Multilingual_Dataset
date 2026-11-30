@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_019",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Population Statistics",
+  "title": "Population Statistics - Data Analysis",
+  "image_filename": "exp_019.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      83,
+      43,
+      91,
+      47,
+      61
+    ]
+  }
+}

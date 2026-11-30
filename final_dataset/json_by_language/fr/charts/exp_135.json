@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_135",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Sport",
+  "title": "Sport - Analyse des données",
+  "image_filename": "exp_135.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      47,
+      83,
+      73,
+      94,
+      44
+    ],
+    "x_values": [
+      91,
+      52,
+      6,
+      55,
+      83,
+      77,
+      94,
+      39
+    ],
+    "y_values": [
+      80,
+      33,
+      41,
+      36,
+      101,
+      114,
+      104,
+      150
+    ]
+  }
+}

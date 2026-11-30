@@ -1,0 +1,301 @@
+﻿sample_id,image_filename,json_filename,image_type,chart_type,language,topic,title,split,source
+pilot_001,pilot_001.png,pilot_001.json,forms,,fr,Éducation,Formulaire d'inscription,pilot,synthetic
+pilot_002,pilot_002.png,pilot_002.json,tables,,fr,Santé,Statistiques agricoles,pilot,synthetic
+pilot_003,pilot_003.png,pilot_003.json,forms,,ar,الأعمال,استمارة متابعة مشروع,pilot,synthetic
+pilot_004,pilot_004.png,pilot_004.json,tables,,en,Finance,Energy Consumption Data,pilot,synthetic
+pilot_005,pilot_005.png,pilot_005.json,charts,pie,fr,Environnement,Répartition des clients,pilot,synthetic
+pilot_006,pilot_006.png,pilot_006.json,charts,pie,ar,النقل,مؤشرات الإنتاج,pilot,synthetic
+pilot_007,pilot_007.png,pilot_007.json,forms,,en,Agriculture,Student Registration Form,pilot,synthetic
+pilot_008,pilot_008.png,pilot_008.json,forms,,en,Technology,Service Evaluation Form,pilot,synthetic
+pilot_009,pilot_009.png,pilot_009.json,tables,,ar,الطاقة,إحصائيات الإنتاج الزراعي,pilot,synthetic
+pilot_010,pilot_010.png,pilot_010.json,charts,line,fr,Météo,Évolution des températures,pilot,synthetic
+pilot_011,pilot_011.png,pilot_011.json,forms,,ar,السياحة,استمارة بيانات بحث,pilot,synthetic
+pilot_012,pilot_012.png,pilot_012.json,charts,scatter,ar,التجارة الإلكترونية,توزيع العملاء,pilot,synthetic
+pilot_013,pilot_013.png,pilot_013.json,tables,,en,Sports,Transportation Statistics,pilot,synthetic
+pilot_014,pilot_014.png,pilot_014.json,charts,bar,en,Population Statistics,Performance Analysis,pilot,synthetic
+pilot_015,pilot_015.png,pilot_015.json,tables,,fr,Recherche scientifique,Rapport de performance des étudiants,pilot,synthetic
+pilot_016,pilot_016.png,pilot_016.json,forms,,fr,Télécommunications,Demande de maintenance,pilot,synthetic
+pilot_017,pilot_017.png,pilot_017.json,charts,bar,ar,الخدمات العامة,تطور درجات الحرارة,pilot,synthetic
+pilot_018,pilot_018.png,pilot_018.json,charts,line,en,Industrial Production,Study and Results Relationship,pilot,synthetic
+pilot_019,pilot_019.png,pilot_019.json,tables,,ar,الخدمات اللوجستية,تقرير جودة الخدمات,pilot,synthetic
+pilot_020,pilot_020.png,pilot_020.json,tables,,ar,رضا العملاء,إحصائيات النقل,pilot,synthetic
+exp_001,exp_001.png,exp_001.json,forms,,ar,الرياضة,الرياضة - استمارة,expansion,synthetic
+exp_002,exp_002.png,exp_002.json,tables,,ar,الخدمات اللوجستية,الخدمات اللوجستية - إحصائيات,expansion,synthetic
+exp_003,exp_003.png,exp_003.json,forms,,ar,الزراعة,الزراعة - استمارة,expansion,synthetic
+exp_004,exp_004.png,exp_004.json,forms,,fr,Sport,Sport - Formulaire,expansion,synthetic
+exp_005,exp_005.png,exp_005.json,forms,,en,Logistics,Logistics - Form,expansion,synthetic
+exp_006,exp_006.png,exp_006.json,forms,,ar,السياحة,السياحة - استمارة,expansion,synthetic
+exp_007,exp_007.png,exp_007.json,tables,,fr,Finance,Finance - Statistiques,expansion,synthetic
+exp_008,exp_008.png,exp_008.json,tables,,ar,النقل,النقل - إحصائيات,expansion,synthetic
+exp_009,exp_009.png,exp_009.json,tables,,ar,التجارة الإلكترونية,التجارة الإلكترونية - إحصائيات,expansion,synthetic
+exp_010,exp_010.png,exp_010.json,tables,,en,Weather,Weather - Statistics,expansion,synthetic
+exp_011,exp_011.png,exp_011.json,forms,,en,Agriculture,Agriculture - Form,expansion,synthetic
+exp_012,exp_012.png,exp_012.json,charts,bar,ar,الطاقة,الطاقة - تحليل بياني,expansion,synthetic
+exp_013,exp_013.png,exp_013.json,forms,,fr,Commerce électronique,Commerce électronique - Formulaire,expansion,synthetic
+exp_014,exp_014.png,exp_014.json,charts,bar,en,Customer Satisfaction,Customer Satisfaction - Data Analysis,expansion,synthetic
+exp_015,exp_015.png,exp_015.json,tables,,fr,Énergie,Énergie - Statistiques,expansion,synthetic
+exp_016,exp_016.png,exp_016.json,charts,scatter,ar,الخدمات العامة,الخدمات العامة - تحليل بياني,expansion,synthetic
+exp_017,exp_017.png,exp_017.json,charts,pie,en,Transportation,Transportation - Data Analysis,expansion,synthetic
+exp_018,exp_018.png,exp_018.json,forms,,en,Customer Satisfaction,Customer Satisfaction - Form,expansion,synthetic
+exp_019,exp_019.png,exp_019.json,charts,line,en,Population Statistics,Population Statistics - Data Analysis,expansion,synthetic
+exp_020,exp_020.png,exp_020.json,charts,pie,en,Transportation,Transportation - Data Analysis,expansion,synthetic
+exp_021,exp_021.png,exp_021.json,charts,pie,ar,التعليم,التعليم - تحليل بياني,expansion,synthetic
+exp_022,exp_022.png,exp_022.json,charts,pie,ar,النقل,النقل - تحليل بياني,expansion,synthetic
+exp_023,exp_023.png,exp_023.json,tables,,en,Telecommunications,Telecommunications - Statistics,expansion,synthetic
+exp_024,exp_024.png,exp_024.json,tables,,en,Telecommunications,Telecommunications - Statistics,expansion,synthetic
+exp_025,exp_025.png,exp_025.json,tables,,fr,Éducation,Éducation - Statistiques,expansion,synthetic
+exp_026,exp_026.png,exp_026.json,charts,bar,en,Finance,Finance - Data Analysis,expansion,synthetic
+exp_027,exp_027.png,exp_027.json,forms,,en,Customer Satisfaction,Customer Satisfaction - Form,expansion,synthetic
+exp_028,exp_028.png,exp_028.json,forms,,fr,Sport,Sport - Formulaire,expansion,synthetic
+exp_029,exp_029.png,exp_029.json,forms,,fr,Production industrielle,Production industrielle - Formulaire,expansion,synthetic
+exp_030,exp_030.png,exp_030.json,tables,,fr,Tourisme,Tourisme - Statistiques,expansion,synthetic
+exp_031,exp_031.png,exp_031.json,forms,,ar,الطقس,الطقس - استمارة,expansion,synthetic
+exp_032,exp_032.png,exp_032.json,forms,,en,Energy,Energy - Form,expansion,synthetic
+exp_033,exp_033.png,exp_033.json,forms,,en,Finance,Finance - Form,expansion,synthetic
+exp_034,exp_034.png,exp_034.json,forms,,ar,الإنتاج الصناعي,الإنتاج الصناعي - استمارة,expansion,synthetic
+exp_035,exp_035.png,exp_035.json,forms,,fr,Météo,Météo - Formulaire,expansion,synthetic
+exp_036,exp_036.png,exp_036.json,forms,,ar,الاتصالات,الاتصالات - استمارة,expansion,synthetic
+exp_037,exp_037.png,exp_037.json,charts,pie,fr,Environnement,Environnement - Analyse des données,expansion,synthetic
+exp_038,exp_038.png,exp_038.json,charts,bar,fr,Santé,Santé - Analyse des données,expansion,synthetic
+exp_039,exp_039.png,exp_039.json,charts,pie,fr,Télécommunications,Télécommunications - Analyse des données,expansion,synthetic
+exp_040,exp_040.png,exp_040.json,tables,,en,Environment,Environment - Statistics,expansion,synthetic
+exp_041,exp_041.png,exp_041.json,forms,,ar,السياحة,السياحة - استمارة,expansion,synthetic
+exp_042,exp_042.png,exp_042.json,tables,,fr,Agriculture,Agriculture - Statistiques,expansion,synthetic
+exp_043,exp_043.png,exp_043.json,tables,,en,Telecommunications,Telecommunications - Statistics,expansion,synthetic
+exp_044,exp_044.png,exp_044.json,forms,,en,Sports,Sports - Form,expansion,synthetic
+exp_045,exp_045.png,exp_045.json,tables,,fr,Transport,Transport - Statistiques,expansion,synthetic
+exp_046,exp_046.png,exp_046.json,tables,,en,Logistics,Logistics - Statistics,expansion,synthetic
+exp_047,exp_047.png,exp_047.json,forms,,en,Environment,Environment - Form,expansion,synthetic
+exp_048,exp_048.png,exp_048.json,forms,,fr,Énergie,Énergie - Formulaire,expansion,synthetic
+exp_049,exp_049.png,exp_049.json,forms,,en,Sports,Sports - Form,expansion,synthetic
+exp_050,exp_050.png,exp_050.json,forms,,en,Healthcare,Healthcare - Form,expansion,synthetic
+exp_051,exp_051.png,exp_051.json,forms,,ar,الإنتاج الصناعي,الإنتاج الصناعي - استمارة,expansion,synthetic
+exp_052,exp_052.png,exp_052.json,forms,,fr,Commerce,Commerce - Formulaire,expansion,synthetic
+exp_053,exp_053.png,exp_053.json,charts,line,en,Scientific Research,Scientific Research - Data Analysis,expansion,synthetic
+exp_054,exp_054.png,exp_054.json,tables,,en,Customer Satisfaction,Customer Satisfaction - Statistics,expansion,synthetic
+exp_055,exp_055.png,exp_055.json,tables,,ar,الطقس,الطقس - إحصائيات,expansion,synthetic
+exp_056,exp_056.png,exp_056.json,charts,line,ar,الإحصاء السكاني,الإحصاء السكاني - تحليل بياني,expansion,synthetic
+exp_057,exp_057.png,exp_057.json,forms,,ar,البحث العلمي,البحث العلمي - استمارة,expansion,synthetic
+exp_058,exp_058.png,exp_058.json,charts,pie,ar,الخدمات اللوجستية,الخدمات اللوجستية - تحليل بياني,expansion,synthetic
+exp_059,exp_059.png,exp_059.json,charts,line,ar,المالية,المالية - تحليل بياني,expansion,synthetic
+exp_060,exp_060.png,exp_060.json,charts,bar,en,Finance,Finance - Data Analysis,expansion,synthetic
+exp_061,exp_061.png,exp_061.json,tables,,en,Telecommunications,Telecommunications - Statistics,expansion,synthetic
+exp_062,exp_062.png,exp_062.json,tables,,ar,التجارة الإلكترونية,التجارة الإلكترونية - إحصائيات,expansion,synthetic
+exp_063,exp_063.png,exp_063.json,tables,,fr,Météo,Météo - Statistiques,expansion,synthetic
+exp_064,exp_064.png,exp_064.json,tables,,fr,Agriculture,Agriculture - Statistiques,expansion,synthetic
+exp_065,exp_065.png,exp_065.json,charts,scatter,en,Agriculture,Agriculture - Data Analysis,expansion,synthetic
+exp_066,exp_066.png,exp_066.json,forms,,en,Tourism,Tourism - Form,expansion,synthetic
+exp_067,exp_067.png,exp_067.json,forms,,fr,Services publics,Services publics - Formulaire,expansion,synthetic
+exp_068,exp_068.png,exp_068.json,forms,,fr,Recherche scientifique,Recherche scientifique - Formulaire,expansion,synthetic
+exp_069,exp_069.png,exp_069.json,tables,,fr,Services publics,Services publics - Statistiques,expansion,synthetic
+exp_070,exp_070.png,exp_070.json,charts,pie,en,Transportation,Transportation - Data Analysis,expansion,synthetic
+exp_071,exp_071.png,exp_071.json,charts,line,ar,الإحصاء السكاني,الإحصاء السكاني - تحليل بياني,expansion,synthetic
+exp_072,exp_072.png,exp_072.json,tables,,en,Environment,Environment - Statistics,expansion,synthetic
+exp_073,exp_073.png,exp_073.json,forms,,ar,الطاقة,الطاقة - استمارة,expansion,synthetic
+exp_074,exp_074.png,exp_074.json,forms,,en,Environment,Environment - Form,expansion,synthetic
+exp_075,exp_075.png,exp_075.json,charts,line,ar,التكنولوجيا,التكنولوجيا - تحليل بياني,expansion,synthetic
+exp_076,exp_076.png,exp_076.json,tables,,ar,الرياضة,الرياضة - إحصائيات,expansion,synthetic
+exp_077,exp_077.png,exp_077.json,charts,line,fr,Éducation,Éducation - Analyse des données,expansion,synthetic
+exp_078,exp_078.png,exp_078.json,forms,,en,Business,Business - Form,expansion,synthetic
+exp_079,exp_079.png,exp_079.json,forms,,ar,البحث العلمي,البحث العلمي - استمارة,expansion,synthetic
+exp_080,exp_080.png,exp_080.json,tables,,ar,المالية,المالية - إحصائيات,expansion,synthetic
+exp_081,exp_081.png,exp_081.json,tables,,fr,Santé,Santé - Statistiques,expansion,synthetic
+exp_082,exp_082.png,exp_082.json,tables,,en,Technology,Technology - Statistics,expansion,synthetic
+exp_083,exp_083.png,exp_083.json,charts,line,fr,Agriculture,Agriculture - Analyse des données,expansion,synthetic
+exp_084,exp_084.png,exp_084.json,charts,bar,fr,Recherche scientifique,Recherche scientifique - Analyse des données,expansion,synthetic
+exp_085,exp_085.png,exp_085.json,charts,line,en,E-commerce,E-commerce - Data Analysis,expansion,synthetic
+exp_086,exp_086.png,exp_086.json,charts,pie,fr,Finance,Finance - Analyse des données,expansion,synthetic
+exp_087,exp_087.png,exp_087.json,charts,pie,ar,البيئة,البيئة - تحليل بياني,expansion,synthetic
+exp_088,exp_088.png,exp_088.json,forms,,en,Customer Satisfaction,Customer Satisfaction - Form,expansion,synthetic
+exp_089,exp_089.png,exp_089.json,tables,,ar,الإنتاج الصناعي,الإنتاج الصناعي - إحصائيات,expansion,synthetic
+exp_090,exp_090.png,exp_090.json,tables,,fr,Services publics,Services publics - Statistiques,expansion,synthetic
+exp_091,exp_091.png,exp_091.json,charts,line,ar,التعليم,التعليم - تحليل بياني,expansion,synthetic
+exp_092,exp_092.png,exp_092.json,tables,,ar,المالية,المالية - إحصائيات,expansion,synthetic
+exp_093,exp_093.png,exp_093.json,tables,,ar,الطاقة,الطاقة - إحصائيات,expansion,synthetic
+exp_094,exp_094.png,exp_094.json,charts,bar,fr,Statistiques démographiques,Statistiques démographiques - Analyse des données,expansion,synthetic
+exp_095,exp_095.png,exp_095.json,tables,,en,Tourism,Tourism - Statistics,expansion,synthetic
+exp_096,exp_096.png,exp_096.json,forms,,en,Sports,Sports - Form,expansion,synthetic
+exp_097,exp_097.png,exp_097.json,forms,,ar,الإنتاج الصناعي,الإنتاج الصناعي - استمارة,expansion,synthetic
+exp_098,exp_098.png,exp_098.json,forms,,ar,الاتصالات,الاتصالات - استمارة,expansion,synthetic
+exp_099,exp_099.png,exp_099.json,forms,,ar,رضا العملاء,رضا العملاء - استمارة,expansion,synthetic
+exp_100,exp_100.png,exp_100.json,tables,,fr,Technologie,Technologie - Statistiques,expansion,synthetic
+exp_101,exp_101.png,exp_101.json,charts,pie,fr,Technologie,Technologie - Analyse des données,expansion,synthetic
+exp_102,exp_102.png,exp_102.json,forms,,en,Finance,Finance - Form,expansion,synthetic
+exp_103,exp_103.png,exp_103.json,charts,line,ar,الطقس,الطقس - تحليل بياني,expansion,synthetic
+exp_104,exp_104.png,exp_104.json,forms,,ar,التكنولوجيا,التكنولوجيا - استمارة,expansion,synthetic
+exp_105,exp_105.png,exp_105.json,forms,,fr,Éducation,Éducation - Formulaire,expansion,synthetic
+exp_106,exp_106.png,exp_106.json,charts,scatter,ar,الطاقة,الطاقة - تحليل بياني,expansion,synthetic
+exp_107,exp_107.png,exp_107.json,forms,,fr,Santé,Santé - Formulaire,expansion,synthetic
+exp_108,exp_108.png,exp_108.json,tables,,ar,الخدمات العامة,الخدمات العامة - إحصائيات,expansion,synthetic
+exp_109,exp_109.png,exp_109.json,forms,,fr,Technologie,Technologie - Formulaire,expansion,synthetic
+exp_110,exp_110.png,exp_110.json,tables,,fr,Production industrielle,Production industrielle - Statistiques,expansion,synthetic
+exp_111,exp_111.png,exp_111.json,forms,,ar,الخدمات العامة,الخدمات العامة - استمارة,expansion,synthetic
+exp_112,exp_112.png,exp_112.json,forms,,fr,Statistiques démographiques,Statistiques démographiques - Formulaire,expansion,synthetic
+exp_113,exp_113.png,exp_113.json,charts,scatter,ar,الزراعة,الزراعة - تحليل بياني,expansion,synthetic
+exp_114,exp_114.png,exp_114.json,tables,,en,Logistics,Logistics - Statistics,expansion,synthetic
+exp_115,exp_115.png,exp_115.json,forms,,ar,الرياضة,الرياضة - استمارة,expansion,synthetic
+exp_116,exp_116.png,exp_116.json,charts,line,en,Logistics,Logistics - Data Analysis,expansion,synthetic
+exp_117,exp_117.png,exp_117.json,forms,,fr,Commerce électronique,Commerce électronique - Formulaire,expansion,synthetic
+exp_118,exp_118.png,exp_118.json,charts,line,en,Transportation,Transportation - Data Analysis,expansion,synthetic
+exp_119,exp_119.png,exp_119.json,charts,bar,ar,التكنولوجيا,التكنولوجيا - تحليل بياني,expansion,synthetic
+exp_120,exp_120.png,exp_120.json,tables,,ar,السياحة,السياحة - إحصائيات,expansion,synthetic
+exp_121,exp_121.png,exp_121.json,forms,,fr,Logistique,Logistique - Formulaire,expansion,synthetic
+exp_122,exp_122.png,exp_122.json,charts,line,fr,Services publics,Services publics - Analyse des données,expansion,synthetic
+exp_123,exp_123.png,exp_123.json,tables,,en,Business,Business - Statistics,expansion,synthetic
+exp_124,exp_124.png,exp_124.json,forms,,fr,Commerce électronique,Commerce électronique - Formulaire,expansion,synthetic
+exp_125,exp_125.png,exp_125.json,forms,,fr,Logistique,Logistique - Formulaire,expansion,synthetic
+exp_126,exp_126.png,exp_126.json,charts,pie,en,Finance,Finance - Data Analysis,expansion,synthetic
+exp_127,exp_127.png,exp_127.json,charts,bar,ar,الطاقة,الطاقة - تحليل بياني,expansion,synthetic
+exp_128,exp_128.png,exp_128.json,tables,,ar,الخدمات العامة,الخدمات العامة - إحصائيات,expansion,synthetic
+exp_129,exp_129.png,exp_129.json,forms,,ar,الزراعة,الزراعة - استمارة,expansion,synthetic
+exp_130,exp_130.png,exp_130.json,charts,line,en,Transportation,Transportation - Data Analysis,expansion,synthetic
+exp_131,exp_131.png,exp_131.json,forms,,fr,Services publics,Services publics - Formulaire,expansion,synthetic
+exp_132,exp_132.png,exp_132.json,forms,,en,Business,Business - Form,expansion,synthetic
+exp_133,exp_133.png,exp_133.json,charts,bar,en,Technology,Technology - Data Analysis,expansion,synthetic
+exp_134,exp_134.png,exp_134.json,tables,,fr,Commerce,Commerce - Statistiques,expansion,synthetic
+exp_135,exp_135.png,exp_135.json,charts,scatter,fr,Sport,Sport - Analyse des données,expansion,synthetic
+exp_136,exp_136.png,exp_136.json,tables,,ar,التعليم,التعليم - إحصائيات,expansion,synthetic
+exp_137,exp_137.png,exp_137.json,tables,,ar,الأعمال,الأعمال - إحصائيات,expansion,synthetic
+exp_138,exp_138.png,exp_138.json,tables,,fr,Santé,Santé - Statistiques,expansion,synthetic
+exp_139,exp_139.png,exp_139.json,charts,pie,en,Business,Business - Data Analysis,expansion,synthetic
+exp_140,exp_140.png,exp_140.json,forms,,fr,Services publics,Services publics - Formulaire,expansion,synthetic
+exp_141,exp_141.png,exp_141.json,forms,,ar,رضا العملاء,رضا العملاء - استمارة,expansion,synthetic
+exp_142,exp_142.png,exp_142.json,charts,bar,ar,الطاقة,الطاقة - تحليل بياني,expansion,synthetic
+exp_143,exp_143.png,exp_143.json,forms,,ar,الأعمال,الأعمال - استمارة,expansion,synthetic
+exp_144,exp_144.png,exp_144.json,charts,bar,ar,التجارة الإلكترونية,التجارة الإلكترونية - تحليل بياني,expansion,synthetic
+exp_145,exp_145.png,exp_145.json,tables,,en,Population Statistics,Population Statistics - Statistics,expansion,synthetic
+exp_146,exp_146.png,exp_146.json,forms,,fr,Satisfaction client,Satisfaction client - Formulaire,expansion,synthetic
+exp_147,exp_147.png,exp_147.json,tables,,ar,التعليم,التعليم - إحصائيات,expansion,synthetic
+exp_148,exp_148.png,exp_148.json,forms,,fr,Éducation,Éducation - Formulaire,expansion,synthetic
+exp_149,exp_149.png,exp_149.json,forms,,en,Transportation,Transportation - Form,expansion,synthetic
+exp_150,exp_150.png,exp_150.json,charts,scatter,en,Technology,Technology - Data Analysis,expansion,synthetic
+exp_151,exp_151.png,exp_151.json,charts,scatter,en,Healthcare,Healthcare - Data Analysis,expansion,synthetic
+exp_152,exp_152.png,exp_152.json,forms,,fr,Éducation,Éducation - Formulaire,expansion,synthetic
+exp_153,exp_153.png,exp_153.json,charts,line,fr,Environnement,Environnement - Analyse des données,expansion,synthetic
+exp_154,exp_154.png,exp_154.json,forms,,en,Energy,Energy - Form,expansion,synthetic
+exp_155,exp_155.png,exp_155.json,charts,bar,fr,Statistiques démographiques,Statistiques démographiques - Analyse des données,expansion,synthetic
+exp_156,exp_156.png,exp_156.json,charts,bar,fr,Commerce électronique,Commerce électronique - Analyse des données,expansion,synthetic
+exp_157,exp_157.png,exp_157.json,charts,bar,ar,الاتصالات,الاتصالات - تحليل بياني,expansion,synthetic
+exp_158,exp_158.png,exp_158.json,charts,pie,en,Agriculture,Agriculture - Data Analysis,expansion,synthetic
+exp_159,exp_159.png,exp_159.json,forms,,ar,المالية,المالية - استمارة,expansion,synthetic
+exp_160,exp_160.png,exp_160.json,forms,,en,E-commerce,E-commerce - Form,expansion,synthetic
+exp_161,exp_161.png,exp_161.json,charts,bar,en,Sports,Sports - Data Analysis,expansion,synthetic
+exp_162,exp_162.png,exp_162.json,tables,,fr,Environnement,Environnement - Statistiques,expansion,synthetic
+exp_163,exp_163.png,exp_163.json,tables,,en,Business,Business - Statistics,expansion,synthetic
+exp_164,exp_164.png,exp_164.json,forms,,en,Scientific Research,Scientific Research - Form,expansion,synthetic
+exp_165,exp_165.png,exp_165.json,tables,,en,Healthcare,Healthcare - Statistics,expansion,synthetic
+exp_166,exp_166.png,exp_166.json,forms,,en,Business,Business - Form,expansion,synthetic
+exp_167,exp_167.png,exp_167.json,charts,line,fr,Statistiques démographiques,Statistiques démographiques - Analyse des données,expansion,synthetic
+exp_168,exp_168.png,exp_168.json,forms,,fr,Commerce,Commerce - Formulaire,expansion,synthetic
+exp_169,exp_169.png,exp_169.json,charts,line,en,Healthcare,Healthcare - Data Analysis,expansion,synthetic
+exp_170,exp_170.png,exp_170.json,charts,bar,fr,Recherche scientifique,Recherche scientifique - Analyse des données,expansion,synthetic
+exp_171,exp_171.png,exp_171.json,charts,scatter,fr,Tourisme,Tourisme - Analyse des données,expansion,synthetic
+exp_172,exp_172.png,exp_172.json,charts,pie,fr,Sport,Sport - Analyse des données,expansion,synthetic
+exp_173,exp_173.png,exp_173.json,charts,pie,en,Population Statistics,Population Statistics - Data Analysis,expansion,synthetic
+exp_174,exp_174.png,exp_174.json,tables,,en,Industrial Production,Industrial Production - Statistics,expansion,synthetic
+exp_175,exp_175.png,exp_175.json,forms,,fr,Commerce électronique,Commerce électronique - Formulaire,expansion,synthetic
+exp_176,exp_176.png,exp_176.json,forms,,ar,التجارة الإلكترونية,التجارة الإلكترونية - استمارة,expansion,synthetic
+exp_177,exp_177.png,exp_177.json,charts,scatter,ar,النقل,النقل - تحليل بياني,expansion,synthetic
+exp_178,exp_178.png,exp_178.json,tables,,fr,Météo,Météo - Statistiques,expansion,synthetic
+exp_179,exp_179.png,exp_179.json,tables,,ar,الطاقة,الطاقة - إحصائيات,expansion,synthetic
+exp_180,exp_180.png,exp_180.json,forms,,ar,الإنتاج الصناعي,الإنتاج الصناعي - استمارة,expansion,synthetic
+exp_181,exp_181.png,exp_181.json,tables,,ar,النقل,النقل - إحصائيات,expansion,synthetic
+exp_182,exp_182.png,exp_182.json,tables,,fr,Agriculture,Agriculture - Statistiques,expansion,synthetic
+exp_183,exp_183.png,exp_183.json,charts,scatter,fr,Environnement,Environnement - Analyse des données,expansion,synthetic
+exp_184,exp_184.png,exp_184.json,tables,,en,Public Services,Public Services - Statistics,expansion,synthetic
+exp_185,exp_185.png,exp_185.json,forms,,fr,Agriculture,Agriculture - Formulaire,expansion,synthetic
+exp_186,exp_186.png,exp_186.json,charts,scatter,fr,Recherche scientifique,Recherche scientifique - Analyse des données,expansion,synthetic
+exp_187,exp_187.png,exp_187.json,charts,pie,fr,Satisfaction client,Satisfaction client - Analyse des données,expansion,synthetic
+exp_188,exp_188.png,exp_188.json,tables,,fr,Météo,Météo - Statistiques,expansion,synthetic
+exp_189,exp_189.png,exp_189.json,forms,,ar,المالية,المالية - استمارة,expansion,synthetic
+exp_190,exp_190.png,exp_190.json,charts,scatter,ar,الطقس,الطقس - تحليل بياني,expansion,synthetic
+exp_191,exp_191.png,exp_191.json,forms,,en,Scientific Research,Scientific Research - Form,expansion,synthetic
+exp_192,exp_192.png,exp_192.json,tables,,en,Customer Satisfaction,Customer Satisfaction - Statistics,expansion,synthetic
+exp_193,exp_193.png,exp_193.json,forms,,en,Telecommunications,Telecommunications - Form,expansion,synthetic
+exp_194,exp_194.png,exp_194.json,charts,bar,en,E-commerce,E-commerce - Data Analysis,expansion,synthetic
+exp_195,exp_195.png,exp_195.json,tables,,en,Logistics,Logistics - Statistics,expansion,synthetic
+exp_196,exp_196.png,exp_196.json,forms,,ar,التعليم,التعليم - استمارة,expansion,synthetic
+exp_197,exp_197.png,exp_197.json,charts,bar,en,Healthcare,Healthcare - Data Analysis,expansion,synthetic
+exp_198,exp_198.png,exp_198.json,tables,,ar,الإحصاء السكاني,الإحصاء السكاني - إحصائيات,expansion,synthetic
+exp_199,exp_199.png,exp_199.json,charts,scatter,fr,Recherche scientifique,Recherche scientifique - Analyse des données,expansion,synthetic
+exp_200,exp_200.png,exp_200.json,forms,,fr,Énergie,Énergie - Formulaire,expansion,synthetic
+exp_201,exp_201.png,exp_201.json,charts,pie,fr,Transport,Transport - Analyse des données,expansion,synthetic
+exp_202,exp_202.png,exp_202.json,tables,,fr,Commerce électronique,Commerce électronique - Statistiques,expansion,synthetic
+exp_203,exp_203.png,exp_203.json,charts,bar,fr,Recherche scientifique,Recherche scientifique - Analyse des données,expansion,synthetic
+exp_204,exp_204.png,exp_204.json,tables,,en,Business,Business - Statistics,expansion,synthetic
+exp_205,exp_205.png,exp_205.json,tables,,fr,Technologie,Technologie - Statistiques,expansion,synthetic
+exp_206,exp_206.png,exp_206.json,charts,bar,ar,البيئة,البيئة - تحليل بياني,expansion,synthetic
+exp_207,exp_207.png,exp_207.json,tables,,en,Environment,Environment - Statistics,expansion,synthetic
+exp_208,exp_208.png,exp_208.json,tables,,fr,Télécommunications,Télécommunications - Statistiques,expansion,synthetic
+exp_209,exp_209.png,exp_209.json,charts,line,fr,Statistiques démographiques,Statistiques démographiques - Analyse des données,expansion,synthetic
+exp_210,exp_210.png,exp_210.json,charts,scatter,ar,الرياضة,الرياضة - تحليل بياني,expansion,synthetic
+exp_211,exp_211.png,exp_211.json,forms,,fr,Finance,Finance - Formulaire,expansion,synthetic
+exp_212,exp_212.png,exp_212.json,forms,,en,Environment,Environment - Form,expansion,synthetic
+exp_213,exp_213.png,exp_213.json,tables,,ar,الخدمات اللوجستية,الخدمات اللوجستية - إحصائيات,expansion,synthetic
+exp_214,exp_214.png,exp_214.json,tables,,en,Weather,Weather - Statistics,expansion,synthetic
+exp_215,exp_215.png,exp_215.json,forms,,en,Tourism,Tourism - Form,expansion,synthetic
+exp_216,exp_216.png,exp_216.json,tables,,fr,Production industrielle,Production industrielle - Statistiques,expansion,synthetic
+exp_217,exp_217.png,exp_217.json,forms,,ar,الرياضة,الرياضة - استمارة,expansion,synthetic
+exp_218,exp_218.png,exp_218.json,tables,,en,Technology,Technology - Statistics,expansion,synthetic
+exp_219,exp_219.png,exp_219.json,charts,line,fr,Production industrielle,Production industrielle - Analyse des données,expansion,synthetic
+exp_220,exp_220.png,exp_220.json,forms,,en,E-commerce,E-commerce - Form,expansion,synthetic
+exp_221,exp_221.png,exp_221.json,tables,,ar,التعليم,التعليم - إحصائيات,expansion,synthetic
+exp_222,exp_222.png,exp_222.json,charts,pie,fr,Services publics,Services publics - Analyse des données,expansion,synthetic
+exp_223,exp_223.png,exp_223.json,tables,,en,Logistics,Logistics - Statistics,expansion,synthetic
+exp_224,exp_224.png,exp_224.json,charts,line,en,Environment,Environment - Data Analysis,expansion,synthetic
+exp_225,exp_225.png,exp_225.json,tables,,fr,Tourisme,Tourisme - Statistiques,expansion,synthetic
+exp_226,exp_226.png,exp_226.json,forms,,en,Customer Satisfaction,Customer Satisfaction - Form,expansion,synthetic
+exp_227,exp_227.png,exp_227.json,forms,,en,Technology,Technology - Form,expansion,synthetic
+exp_228,exp_228.png,exp_228.json,charts,scatter,fr,Environnement,Environnement - Analyse des données,expansion,synthetic
+exp_229,exp_229.png,exp_229.json,charts,scatter,fr,Télécommunications,Télécommunications - Analyse des données,expansion,synthetic
+exp_230,exp_230.png,exp_230.json,forms,,ar,الرياضة,الرياضة - استمارة,expansion,synthetic
+exp_231,exp_231.png,exp_231.json,tables,,fr,Logistique,Logistique - Statistiques,expansion,synthetic
+exp_232,exp_232.png,exp_232.json,charts,scatter,en,Tourism,Tourism - Data Analysis,expansion,synthetic
+exp_233,exp_233.png,exp_233.json,tables,,ar,الصحة,الصحة - إحصائيات,expansion,synthetic
+exp_234,exp_234.png,exp_234.json,charts,line,ar,رضا العملاء,رضا العملاء - تحليل بياني,expansion,synthetic
+exp_235,exp_235.png,exp_235.json,tables,,ar,الاتصالات,الاتصالات - إحصائيات,expansion,synthetic
+exp_236,exp_236.png,exp_236.json,charts,bar,en,Healthcare,Healthcare - Data Analysis,expansion,synthetic
+exp_237,exp_237.png,exp_237.json,charts,pie,ar,الطقس,الطقس - تحليل بياني,expansion,synthetic
+exp_238,exp_238.png,exp_238.json,charts,bar,fr,Satisfaction client,Satisfaction client - Analyse des données,expansion,synthetic
+exp_239,exp_239.png,exp_239.json,tables,,ar,الأعمال,الأعمال - إحصائيات,expansion,synthetic
+exp_240,exp_240.png,exp_240.json,forms,,ar,الخدمات اللوجستية,الخدمات اللوجستية - استمارة,expansion,synthetic
+exp_241,exp_241.png,exp_241.json,tables,,fr,Télécommunications,Télécommunications - Statistiques,expansion,synthetic
+exp_242,exp_242.png,exp_242.json,charts,scatter,en,Public Services,Public Services - Data Analysis,expansion,synthetic
+exp_243,exp_243.png,exp_243.json,tables,,fr,Météo,Météo - Statistiques,expansion,synthetic
+exp_244,exp_244.png,exp_244.json,forms,,fr,Énergie,Énergie - Formulaire,expansion,synthetic
+exp_245,exp_245.png,exp_245.json,tables,,fr,Tourisme,Tourisme - Statistiques,expansion,synthetic
+exp_246,exp_246.png,exp_246.json,tables,,ar,التعليم,التعليم - إحصائيات,expansion,synthetic
+exp_247,exp_247.png,exp_247.json,charts,pie,ar,الخدمات اللوجستية,الخدمات اللوجستية - تحليل بياني,expansion,synthetic
+exp_248,exp_248.png,exp_248.json,tables,,ar,النقل,النقل - إحصائيات,expansion,synthetic
+exp_249,exp_249.png,exp_249.json,tables,,ar,الإحصاء السكاني,الإحصاء السكاني - إحصائيات,expansion,synthetic
+exp_250,exp_250.png,exp_250.json,tables,,fr,Santé,Santé - Statistiques,expansion,synthetic
+exp_251,exp_251.png,exp_251.json,forms,,ar,الطقس,الطقس - استمارة,expansion,synthetic
+exp_252,exp_252.png,exp_252.json,forms,,en,Population Statistics,Population Statistics - Form,expansion,synthetic
+exp_253,exp_253.png,exp_253.json,tables,,en,Tourism,Tourism - Statistics,expansion,synthetic
+exp_254,exp_254.png,exp_254.json,tables,,en,Healthcare,Healthcare - Statistics,expansion,synthetic
+exp_255,exp_255.png,exp_255.json,forms,,fr,Production industrielle,Production industrielle - Formulaire,expansion,synthetic
+exp_256,exp_256.png,exp_256.json,charts,scatter,fr,Technologie,Technologie - Analyse des données,expansion,synthetic
+exp_257,exp_257.png,exp_257.json,forms,,fr,Tourisme,Tourisme - Formulaire,expansion,synthetic
+exp_258,exp_258.png,exp_258.json,tables,,fr,Agriculture,Agriculture - Statistiques,expansion,synthetic
+exp_259,exp_259.png,exp_259.json,tables,,ar,النقل,النقل - إحصائيات,expansion,synthetic
+exp_260,exp_260.png,exp_260.json,charts,scatter,en,Industrial Production,Industrial Production - Data Analysis,expansion,synthetic
+exp_261,exp_261.png,exp_261.json,forms,,en,Telecommunications,Telecommunications - Form,expansion,synthetic
+exp_262,exp_262.png,exp_262.json,charts,scatter,ar,السياحة,السياحة - تحليل بياني,expansion,synthetic
+exp_263,exp_263.png,exp_263.json,forms,,ar,الخدمات العامة,الخدمات العامة - استمارة,expansion,synthetic
+exp_264,exp_264.png,exp_264.json,charts,pie,ar,الطقس,الطقس - تحليل بياني,expansion,synthetic
+exp_265,exp_265.png,exp_265.json,tables,,ar,البحث العلمي,البحث العلمي - إحصائيات,expansion,synthetic
+exp_266,exp_266.png,exp_266.json,forms,,fr,Éducation,Éducation - Formulaire,expansion,synthetic
+exp_267,exp_267.png,exp_267.json,charts,line,ar,الإحصاء السكاني,الإحصاء السكاني - تحليل بياني,expansion,synthetic
+exp_268,exp_268.png,exp_268.json,charts,bar,ar,الزراعة,الزراعة - تحليل بياني,expansion,synthetic
+exp_269,exp_269.png,exp_269.json,tables,,en,Business,Business - Statistics,expansion,synthetic
+exp_270,exp_270.png,exp_270.json,tables,,ar,البحث العلمي,البحث العلمي - إحصائيات,expansion,synthetic
+exp_271,exp_271.png,exp_271.json,tables,,ar,التكنولوجيا,التكنولوجيا - إحصائيات,expansion,synthetic
+exp_272,exp_272.png,exp_272.json,forms,,ar,الإنتاج الصناعي,الإنتاج الصناعي - استمارة,expansion,synthetic
+exp_273,exp_273.png,exp_273.json,tables,,en,Industrial Production,Industrial Production - Statistics,expansion,synthetic
+exp_274,exp_274.png,exp_274.json,tables,,en,Scientific Research,Scientific Research - Statistics,expansion,synthetic
+exp_275,exp_275.png,exp_275.json,tables,,fr,Agriculture,Agriculture - Statistiques,expansion,synthetic
+exp_276,exp_276.png,exp_276.json,charts,pie,ar,الطاقة,الطاقة - تحليل بياني,expansion,synthetic
+exp_277,exp_277.png,exp_277.json,charts,scatter,en,Finance,Finance - Data Analysis,expansion,synthetic
+exp_278,exp_278.png,exp_278.json,charts,scatter,en,Education,Education - Data Analysis,expansion,synthetic
+exp_279,exp_279.png,exp_279.json,tables,,ar,رضا العملاء,رضا العملاء - إحصائيات,expansion,synthetic
+exp_280,exp_280.png,exp_280.json,tables,,en,Healthcare,Healthcare - Statistics,expansion,synthetic

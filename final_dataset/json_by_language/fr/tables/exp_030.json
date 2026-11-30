@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_030",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Tourisme",
+  "title": "Tourisme - Statistiques",
+  "image_filename": "exp_030.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        95,
+        "89%"
+      ],
+      [
+        "Santé",
+        820,
+        "79%"
+      ],
+      [
+        "Énergie",
+        628,
+        "84%"
+      ],
+      [
+        "Transport",
+        776,
+        "68%"
+      ],
+      [
+        "Agriculture",
+        210,
+        "64%"
+      ],
+      [
+        "Technologie",
+        372,
+        "92%"
+      ]
+    ]
+  }
+}

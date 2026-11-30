@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_112",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Statistiques démographiques",
+  "title": "Statistiques démographiques - Formulaire",
+  "image_filename": "exp_112.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Jean Martin"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_154@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_154"
+      },
+      {
+        "label": "Date",
+        "value": "2026/07/16"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "73%"
+      }
+    ]
+  }
+}

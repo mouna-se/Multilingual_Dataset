@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_050",
+  "image_type": "forms",
+  "language": "en",
+  "topic": "Healthcare",
+  "title": "Healthcare - Form",
+  "image_filename": "exp_050.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "User Name",
+        "value": "Sarah Miller"
+      },
+      {
+        "label": "Email Address",
+        "value": "user_92@example.com"
+      },
+      {
+        "label": "Identifier",
+        "value": "ID_092"
+      },
+      {
+        "label": "Date",
+        "value": "2026/09/19"
+      },
+      {
+        "label": "Status",
+        "value": "Approved"
+      },
+      {
+        "label": "Completion Rate",
+        "value": "95%"
+      }
+    ]
+  }
+}

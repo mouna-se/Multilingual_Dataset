@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_196",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "التعليم",
+  "title": "التعليم - استمارة",
+  "image_filename": "exp_196.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "سارة علي"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_238@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_238"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/02/14"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "64%"
+      }
+    ]
+  }
+}

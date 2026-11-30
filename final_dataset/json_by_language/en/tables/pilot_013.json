@@ -1,0 +1,49 @@
+{
+  "sample_id": "pilot_013",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Sports",
+  "title": "Transportation Statistics",
+  "image_filename": "pilot_013.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        285,
+        "56%"
+      ],
+      [
+        "Health",
+        317,
+        "86%"
+      ],
+      [
+        "Energy",
+        721,
+        "59%"
+      ],
+      [
+        "Transport",
+        720,
+        "87%"
+      ],
+      [
+        "Agriculture",
+        841,
+        "54%"
+      ],
+      [
+        "Technology",
+        889,
+        "59%"
+      ]
+    ]
+  }
+}

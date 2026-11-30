@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_211",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Finance",
+  "title": "Finance - Formulaire",
+  "image_filename": "exp_211.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Claire Dubois"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_253@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_253"
+      },
+      {
+        "label": "Date",
+        "value": "2026/09/13"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "86%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_139",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Business",
+  "title": "Business - Data Analysis",
+  "image_filename": "exp_139.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      94,
+      33,
+      27,
+      62,
+      63
+    ]
+  }
+}

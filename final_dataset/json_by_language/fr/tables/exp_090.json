@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_090",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Services publics",
+  "title": "Services publics - Statistiques",
+  "image_filename": "exp_090.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        442,
+        "47%"
+      ],
+      [
+        "Santé",
+        179,
+        "64%"
+      ],
+      [
+        "Énergie",
+        437,
+        "52%"
+      ],
+      [
+        "Transport",
+        83,
+        "99%"
+      ],
+      [
+        "Agriculture",
+        939,
+        "94%"
+      ],
+      [
+        "Technologie",
+        195,
+        "95%"
+      ]
+    ]
+  }
+}

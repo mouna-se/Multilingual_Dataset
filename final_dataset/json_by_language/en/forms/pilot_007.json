@@ -1,0 +1,38 @@
+{
+  "sample_id": "pilot_007",
+  "image_type": "forms",
+  "language": "en",
+  "topic": "Agriculture",
+  "title": "Student Registration Form",
+  "image_filename": "pilot_007.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "fields": [
+      {
+        "label": "User Name",
+        "value": "Sarah Miller"
+      },
+      {
+        "label": "Email Address",
+        "value": "user_7@example.com"
+      },
+      {
+        "label": "Identifier",
+        "value": "ID_007"
+      },
+      {
+        "label": "Date",
+        "value": "2026/03/13"
+      },
+      {
+        "label": "Status",
+        "value": "Approved"
+      },
+      {
+        "label": "Completion Rate",
+        "value": "63%"
+      }
+    ]
+  }
+}

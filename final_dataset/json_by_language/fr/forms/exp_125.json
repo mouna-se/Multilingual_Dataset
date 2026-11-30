@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_125",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Logistique",
+  "title": "Logistique - Formulaire",
+  "image_filename": "exp_125.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Jean Martin"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_167@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_167"
+      },
+      {
+        "label": "Date",
+        "value": "2026/02/11"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "87%"
+      }
+    ]
+  }
+}

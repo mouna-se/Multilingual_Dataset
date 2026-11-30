@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_074",
+  "image_type": "forms",
+  "language": "en",
+  "topic": "Environment",
+  "title": "Environment - Form",
+  "image_filename": "exp_074.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "User Name",
+        "value": "John Carter"
+      },
+      {
+        "label": "Email Address",
+        "value": "user_116@example.com"
+      },
+      {
+        "label": "Identifier",
+        "value": "ID_116"
+      },
+      {
+        "label": "Date",
+        "value": "2026/10/18"
+      },
+      {
+        "label": "Status",
+        "value": "Approved"
+      },
+      {
+        "label": "Completion Rate",
+        "value": "79%"
+      }
+    ]
+  }
+}

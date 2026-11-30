@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_130",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Transportation",
+  "title": "Transportation - Data Analysis",
+  "image_filename": "exp_130.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      65,
+      44,
+      47,
+      58,
+      65
+    ]
+  }
+}

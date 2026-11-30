@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_151",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Healthcare",
+  "title": "Healthcare - Data Analysis",
+  "image_filename": "exp_151.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      91,
+      79,
+      42,
+      58,
+      91
+    ],
+    "x_values": [
+      35,
+      68,
+      29,
+      4,
+      40,
+      20,
+      59,
+      70
+    ],
+    "y_values": [
+      63,
+      65,
+      134,
+      138,
+      81,
+      92,
+      98,
+      69
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_183",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Environnement",
+  "title": "Environnement - Analyse des données",
+  "image_filename": "exp_183.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      50,
+      42,
+      97,
+      37,
+      44
+    ],
+    "x_values": [
+      48,
+      98,
+      19,
+      2,
+      80,
+      24,
+      4,
+      69
+    ],
+    "y_values": [
+      80,
+      140,
+      71,
+      64,
+      143,
+      84,
+      82,
+      35
+    ]
+  }
+}

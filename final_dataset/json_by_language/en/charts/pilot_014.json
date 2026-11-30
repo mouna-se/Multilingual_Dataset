@@ -1,0 +1,27 @@
+{
+  "sample_id": "pilot_014",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Population Statistics",
+  "title": "Performance Analysis",
+  "image_filename": "pilot_014.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      33,
+      98,
+      87,
+      51,
+      54
+    ]
+  }
+}

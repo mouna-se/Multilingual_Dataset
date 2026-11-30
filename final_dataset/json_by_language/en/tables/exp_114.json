@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_114",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Logistics",
+  "title": "Logistics - Statistics",
+  "image_filename": "exp_114.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        519,
+        "67%"
+      ],
+      [
+        "Health",
+        447,
+        "54%"
+      ],
+      [
+        "Energy",
+        930,
+        "59%"
+      ],
+      [
+        "Transport",
+        778,
+        "55%"
+      ],
+      [
+        "Agriculture",
+        273,
+        "53%"
+      ],
+      [
+        "Technology",
+        805,
+        "92%"
+      ]
+    ]
+  }
+}

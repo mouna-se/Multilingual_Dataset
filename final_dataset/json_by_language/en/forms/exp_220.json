@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_220",
+  "image_type": "forms",
+  "language": "en",
+  "topic": "E-commerce",
+  "title": "E-commerce - Form",
+  "image_filename": "exp_220.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "User Name",
+        "value": "Sarah Miller"
+      },
+      {
+        "label": "Email Address",
+        "value": "user_262@example.com"
+      },
+      {
+        "label": "Identifier",
+        "value": "ID_262"
+      },
+      {
+        "label": "Date",
+        "value": "2026/09/14"
+      },
+      {
+        "label": "Status",
+        "value": "Approved"
+      },
+      {
+        "label": "Completion Rate",
+        "value": "89%"
+      }
+    ]
+  }
+}

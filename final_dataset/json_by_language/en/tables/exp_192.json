@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_192",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Customer Satisfaction",
+  "title": "Customer Satisfaction - Statistics",
+  "image_filename": "exp_192.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        370,
+        "71%"
+      ],
+      [
+        "Health",
+        291,
+        "77%"
+      ],
+      [
+        "Energy",
+        906,
+        "90%"
+      ],
+      [
+        "Transport",
+        78,
+        "75%"
+      ],
+      [
+        "Agriculture",
+        898,
+        "95%"
+      ],
+      [
+        "Technology",
+        614,
+        "59%"
+      ]
+    ]
+  }
+}

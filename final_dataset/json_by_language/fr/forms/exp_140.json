@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_140",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Services publics",
+  "title": "Services publics - Formulaire",
+  "image_filename": "exp_140.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Sophie Bernard"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_182@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_182"
+      },
+      {
+        "label": "Date",
+        "value": "2026/06/08"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "74%"
+      }
+    ]
+  }
+}

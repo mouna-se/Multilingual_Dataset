@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_242",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Public Services",
+  "title": "Public Services - Data Analysis",
+  "image_filename": "exp_242.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      24,
+      55,
+      67,
+      33,
+      78
+    ],
+    "x_values": [
+      39,
+      65,
+      19,
+      61,
+      17,
+      23,
+      10,
+      42
+    ],
+    "y_values": [
+      94,
+      43,
+      25,
+      65,
+      68,
+      90,
+      141,
+      84
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_152",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Éducation",
+  "title": "Éducation - Formulaire",
+  "image_filename": "exp_152.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Claire Dubois"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_194@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_194"
+      },
+      {
+        "label": "Date",
+        "value": "2026/02/19"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "69%"
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_199",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Recherche scientifique",
+  "title": "Recherche scientifique - Analyse des données",
+  "image_filename": "exp_199.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      88,
+      33,
+      65,
+      28,
+      50
+    ],
+    "x_values": [
+      77,
+      84,
+      70,
+      22,
+      81,
+      34,
+      35,
+      95
+    ],
+    "y_values": [
+      100,
+      45,
+      13,
+      53,
+      69,
+      140,
+      138,
+      67
+    ]
+  }
+}

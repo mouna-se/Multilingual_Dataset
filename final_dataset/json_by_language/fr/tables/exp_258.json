@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_258",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Agriculture",
+  "title": "Agriculture - Statistiques",
+  "image_filename": "exp_258.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        632,
+        "78%"
+      ],
+      [
+        "Santé",
+        384,
+        "97%"
+      ],
+      [
+        "Énergie",
+        372,
+        "72%"
+      ],
+      [
+        "Transport",
+        21,
+        "81%"
+      ],
+      [
+        "Agriculture",
+        522,
+        "82%"
+      ],
+      [
+        "Technologie",
+        374,
+        "55%"
+      ]
+    ]
+  }
+}

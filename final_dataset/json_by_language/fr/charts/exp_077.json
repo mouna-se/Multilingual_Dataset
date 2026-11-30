@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_077",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Éducation",
+  "title": "Éducation - Analyse des données",
+  "image_filename": "exp_077.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      56,
+      43,
+      88,
+      90,
+      75
+    ]
+  }
+}

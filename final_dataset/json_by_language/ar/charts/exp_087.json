@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_087",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "البيئة",
+  "title": "البيئة - تحليل بياني",
+  "image_filename": "exp_087.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      95,
+      86,
+      54,
+      25,
+      71
+    ]
+  }
+}

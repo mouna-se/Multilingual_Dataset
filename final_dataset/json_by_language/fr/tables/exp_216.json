@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_216",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Production industrielle",
+  "title": "Production industrielle - Statistiques",
+  "image_filename": "exp_216.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        689,
+        "57%"
+      ],
+      [
+        "Santé",
+        901,
+        "53%"
+      ],
+      [
+        "Énergie",
+        94,
+        "87%"
+      ],
+      [
+        "Transport",
+        178,
+        "59%"
+      ],
+      [
+        "Agriculture",
+        564,
+        "82%"
+      ],
+      [
+        "Technologie",
+        460,
+        "45%"
+      ]
+    ]
+  }
+}

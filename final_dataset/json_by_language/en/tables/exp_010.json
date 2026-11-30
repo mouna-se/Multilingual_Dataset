@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_010",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Weather",
+  "title": "Weather - Statistics",
+  "image_filename": "exp_010.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        294,
+        "99%"
+      ],
+      [
+        "Health",
+        75,
+        "68%"
+      ],
+      [
+        "Energy",
+        921,
+        "71%"
+      ],
+      [
+        "Transport",
+        763,
+        "47%"
+      ],
+      [
+        "Agriculture",
+        544,
+        "53%"
+      ],
+      [
+        "Technology",
+        515,
+        "55%"
+      ]
+    ]
+  }
+}

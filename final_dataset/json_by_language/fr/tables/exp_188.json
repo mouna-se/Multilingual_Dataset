@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_188",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Météo",
+  "title": "Météo - Statistiques",
+  "image_filename": "exp_188.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        741,
+        "88%"
+      ],
+      [
+        "Santé",
+        185,
+        "79%"
+      ],
+      [
+        "Énergie",
+        329,
+        "46%"
+      ],
+      [
+        "Transport",
+        865,
+        "87%"
+      ],
+      [
+        "Agriculture",
+        762,
+        "72%"
+      ],
+      [
+        "Technologie",
+        926,
+        "94%"
+      ]
+    ]
+  }
+}

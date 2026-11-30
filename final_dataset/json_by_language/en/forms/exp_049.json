@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_049",
+  "image_type": "forms",
+  "language": "en",
+  "topic": "Sports",
+  "title": "Sports - Form",
+  "image_filename": "exp_049.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "User Name",
+        "value": "Alex Morgan"
+      },
+      {
+        "label": "Email Address",
+        "value": "user_91@example.com"
+      },
+      {
+        "label": "Identifier",
+        "value": "ID_091"
+      },
+      {
+        "label": "Date",
+        "value": "2026/10/06"
+      },
+      {
+        "label": "Status",
+        "value": "Approved"
+      },
+      {
+        "label": "Completion Rate",
+        "value": "70%"
+      }
+    ]
+  }
+}

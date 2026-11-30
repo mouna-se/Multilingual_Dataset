@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_048",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Énergie",
+  "title": "Énergie - Formulaire",
+  "image_filename": "exp_048.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Jean Martin"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_90@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_090"
+      },
+      {
+        "label": "Date",
+        "value": "2026/12/03"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "90%"
+      }
+    ]
+  }
+}

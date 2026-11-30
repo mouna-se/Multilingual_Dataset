@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_149",
+  "image_type": "forms",
+  "language": "en",
+  "topic": "Transportation",
+  "title": "Transportation - Form",
+  "image_filename": "exp_149.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "User Name",
+        "value": "John Carter"
+      },
+      {
+        "label": "Email Address",
+        "value": "user_191@example.com"
+      },
+      {
+        "label": "Identifier",
+        "value": "ID_191"
+      },
+      {
+        "label": "Date",
+        "value": "2026/09/28"
+      },
+      {
+        "label": "Status",
+        "value": "Approved"
+      },
+      {
+        "label": "Completion Rate",
+        "value": "92%"
+      }
+    ]
+  }
+}

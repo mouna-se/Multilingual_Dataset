@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_238",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Satisfaction client",
+  "title": "Satisfaction client - Analyse des données",
+  "image_filename": "exp_238.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      59,
+      77,
+      30,
+      100,
+      53
+    ]
+  }
+}

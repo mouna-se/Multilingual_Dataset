@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_222",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Services publics",
+  "title": "Services publics - Analyse des données",
+  "image_filename": "exp_222.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      99,
+      57,
+      89,
+      44,
+      86
+    ]
+  }
+}

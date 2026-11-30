@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_116",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Logistics",
+  "title": "Logistics - Data Analysis",
+  "image_filename": "exp_116.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      48,
+      33,
+      27,
+      73,
+      92
+    ]
+  }
+}

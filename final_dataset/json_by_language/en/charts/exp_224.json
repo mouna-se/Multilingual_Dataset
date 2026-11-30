@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_224",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Environment",
+  "title": "Environment - Data Analysis",
+  "image_filename": "exp_224.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      28,
+      89,
+      32,
+      77,
+      44
+    ]
+  }
+}

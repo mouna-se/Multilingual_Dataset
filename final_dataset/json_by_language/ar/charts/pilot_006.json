@@ -1,0 +1,27 @@
+{
+  "sample_id": "pilot_006",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "النقل",
+  "title": "مؤشرات الإنتاج",
+  "image_filename": "pilot_006.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      93,
+      30,
+      82,
+      53,
+      24
+    ]
+  }
+}

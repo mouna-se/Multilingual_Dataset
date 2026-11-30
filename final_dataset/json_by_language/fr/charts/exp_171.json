@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_171",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Tourisme",
+  "title": "Tourisme - Analyse des données",
+  "image_filename": "exp_171.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      39,
+      72,
+      48,
+      56,
+      22
+    ],
+    "x_values": [
+      25,
+      54,
+      70,
+      66,
+      40,
+      21,
+      45,
+      56
+    ],
+    "y_values": [
+      143,
+      65,
+      96,
+      128,
+      129,
+      61,
+      85,
+      37
+    ]
+  }
+}

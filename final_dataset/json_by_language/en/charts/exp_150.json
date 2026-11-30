@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_150",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Technology",
+  "title": "Technology - Data Analysis",
+  "image_filename": "exp_150.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      67,
+      58,
+      31,
+      79,
+      59
+    ],
+    "x_values": [
+      55,
+      43,
+      55,
+      36,
+      88,
+      30,
+      48,
+      24
+    ],
+    "y_values": [
+      42,
+      111,
+      57,
+      53,
+      78,
+      126,
+      61,
+      76
+    ]
+  }
+}

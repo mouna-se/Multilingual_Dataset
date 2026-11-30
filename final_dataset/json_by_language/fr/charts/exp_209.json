@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_209",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Statistiques démographiques",
+  "title": "Statistiques démographiques - Analyse des données",
+  "image_filename": "exp_209.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      76,
+      68,
+      93,
+      95,
+      78
+    ]
+  }
+}

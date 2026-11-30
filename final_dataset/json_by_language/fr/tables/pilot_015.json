@@ -1,0 +1,49 @@
+{
+  "sample_id": "pilot_015",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Recherche scientifique",
+  "title": "Rapport de performance des étudiants",
+  "image_filename": "pilot_015.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        233,
+        "60%"
+      ],
+      [
+        "Santé",
+        31,
+        "46%"
+      ],
+      [
+        "Énergie",
+        553,
+        "48%"
+      ],
+      [
+        "Transport",
+        773,
+        "96%"
+      ],
+      [
+        "Agriculture",
+        57,
+        "88%"
+      ],
+      [
+        "Technologie",
+        181,
+        "54%"
+      ]
+    ]
+  }
+}

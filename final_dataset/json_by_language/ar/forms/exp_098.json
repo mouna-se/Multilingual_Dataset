@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_098",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "الاتصالات",
+  "title": "الاتصالات - استمارة",
+  "image_filename": "exp_098.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "أحمد محمد"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_140@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_140"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/01/09"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "61%"
+      }
+    ]
+  }
+}

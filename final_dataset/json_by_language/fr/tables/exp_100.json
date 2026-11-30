@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_100",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Technologie",
+  "title": "Technologie - Statistiques",
+  "image_filename": "exp_100.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        616,
+        "76%"
+      ],
+      [
+        "Santé",
+        729,
+        "63%"
+      ],
+      [
+        "Énergie",
+        716,
+        "67%"
+      ],
+      [
+        "Transport",
+        675,
+        "67%"
+      ],
+      [
+        "Agriculture",
+        518,
+        "98%"
+      ],
+      [
+        "Technologie",
+        189,
+        "95%"
+      ]
+    ]
+  }
+}

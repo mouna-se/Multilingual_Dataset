@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_184",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Public Services",
+  "title": "Public Services - Statistics",
+  "image_filename": "exp_184.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        515,
+        "83%"
+      ],
+      [
+        "Health",
+        52,
+        "48%"
+      ],
+      [
+        "Energy",
+        897,
+        "56%"
+      ],
+      [
+        "Transport",
+        676,
+        "68%"
+      ],
+      [
+        "Agriculture",
+        583,
+        "66%"
+      ],
+      [
+        "Technology",
+        622,
+        "69%"
+      ]
+    ]
+  }
+}

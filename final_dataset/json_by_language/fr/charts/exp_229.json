@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_229",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Télécommunications",
+  "title": "Télécommunications - Analyse des données",
+  "image_filename": "exp_229.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      81,
+      65,
+      63,
+      42,
+      67
+    ],
+    "x_values": [
+      68,
+      71,
+      86,
+      62,
+      13,
+      10,
+      85,
+      53
+    ],
+    "y_values": [
+      37,
+      117,
+      38,
+      100,
+      120,
+      32,
+      91,
+      86
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_219",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Production industrielle",
+  "title": "Production industrielle - Analyse des données",
+  "image_filename": "exp_219.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      75,
+      23,
+      42,
+      24,
+      89
+    ]
+  }
+}

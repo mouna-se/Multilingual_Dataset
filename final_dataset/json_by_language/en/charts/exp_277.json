@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_277",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Finance",
+  "title": "Finance - Data Analysis",
+  "image_filename": "exp_277.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      42,
+      25,
+      88,
+      98,
+      96
+    ],
+    "x_values": [
+      52,
+      80,
+      9,
+      28,
+      100,
+      95,
+      37,
+      15
+    ],
+    "y_values": [
+      98,
+      51,
+      100,
+      54,
+      61,
+      93,
+      96,
+      10
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_180",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "الإنتاج الصناعي",
+  "title": "الإنتاج الصناعي - استمارة",
+  "image_filename": "exp_180.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "أحمد محمد"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_222@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_222"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/04/10"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "79%"
+      }
+    ]
+  }
+}

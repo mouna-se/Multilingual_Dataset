@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_174",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Industrial Production",
+  "title": "Industrial Production - Statistics",
+  "image_filename": "exp_174.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        899,
+        "75%"
+      ],
+      [
+        "Health",
+        232,
+        "46%"
+      ],
+      [
+        "Energy",
+        677,
+        "69%"
+      ],
+      [
+        "Transport",
+        208,
+        "51%"
+      ],
+      [
+        "Agriculture",
+        745,
+        "81%"
+      ],
+      [
+        "Technology",
+        512,
+        "46%"
+      ]
+    ]
+  }
+}

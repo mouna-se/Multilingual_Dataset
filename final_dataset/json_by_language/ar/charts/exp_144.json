@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_144",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "التجارة الإلكترونية",
+  "title": "التجارة الإلكترونية - تحليل بياني",
+  "image_filename": "exp_144.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      63,
+      73,
+      90,
+      77,
+      33
+    ]
+  }
+}

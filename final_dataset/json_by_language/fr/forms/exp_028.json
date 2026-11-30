@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_028",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Sport",
+  "title": "Sport - Formulaire",
+  "image_filename": "exp_028.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Jean Martin"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_70@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_070"
+      },
+      {
+        "label": "Date",
+        "value": "2026/05/23"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "89%"
+      }
+    ]
+  }
+}

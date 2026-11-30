@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_236",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Healthcare",
+  "title": "Healthcare - Data Analysis",
+  "image_filename": "exp_236.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      57,
+      83,
+      55,
+      25,
+      81
+    ]
+  }
+}

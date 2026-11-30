@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_091",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "التعليم",
+  "title": "التعليم - تحليل بياني",
+  "image_filename": "exp_091.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      83,
+      65,
+      81,
+      61,
+      98
+    ]
+  }
+}

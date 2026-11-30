@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_133",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Technology",
+  "title": "Technology - Data Analysis",
+  "image_filename": "exp_133.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      76,
+      50,
+      26,
+      93,
+      84
+    ]
+  }
+}

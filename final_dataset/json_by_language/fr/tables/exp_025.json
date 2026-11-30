@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_025",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Éducation",
+  "title": "Éducation - Statistiques",
+  "image_filename": "exp_025.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        96,
+        "62%"
+      ],
+      [
+        "Santé",
+        138,
+        "83%"
+      ],
+      [
+        "Énergie",
+        804,
+        "72%"
+      ],
+      [
+        "Transport",
+        438,
+        "76%"
+      ],
+      [
+        "Agriculture",
+        498,
+        "84%"
+      ],
+      [
+        "Technologie",
+        445,
+        "62%"
+      ]
+    ]
+  }
+}

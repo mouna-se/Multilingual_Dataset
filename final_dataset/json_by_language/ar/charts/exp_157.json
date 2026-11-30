@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_157",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "الاتصالات",
+  "title": "الاتصالات - تحليل بياني",
+  "image_filename": "exp_157.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      64,
+      70,
+      55,
+      59,
+      21
+    ]
+  }
+}

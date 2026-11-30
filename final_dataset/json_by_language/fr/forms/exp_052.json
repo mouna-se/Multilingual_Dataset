@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_052",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Commerce",
+  "title": "Commerce - Formulaire",
+  "image_filename": "exp_052.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Claire Dubois"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_94@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_094"
+      },
+      {
+        "label": "Date",
+        "value": "2026/03/04"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "77%"
+      }
+    ]
+  }
+}

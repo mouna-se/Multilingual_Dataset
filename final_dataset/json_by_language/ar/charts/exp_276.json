@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_276",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "الطاقة",
+  "title": "الطاقة - تحليل بياني",
+  "image_filename": "exp_276.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      26,
+      78,
+      71,
+      73,
+      41
+    ]
+  }
+}

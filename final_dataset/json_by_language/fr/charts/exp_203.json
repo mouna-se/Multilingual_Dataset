@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_203",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Recherche scientifique",
+  "title": "Recherche scientifique - Analyse des données",
+  "image_filename": "exp_203.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      36,
+      56,
+      80,
+      28,
+      77
+    ]
+  }
+}

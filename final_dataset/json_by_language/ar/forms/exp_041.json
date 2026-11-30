@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_041",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "السياحة",
+  "title": "السياحة - استمارة",
+  "image_filename": "exp_041.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "سارة علي"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_83@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_083"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/08/03"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "68%"
+      }
+    ]
+  }
+}

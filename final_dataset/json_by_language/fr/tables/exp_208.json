@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_208",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Télécommunications",
+  "title": "Télécommunications - Statistiques",
+  "image_filename": "exp_208.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        416,
+        "90%"
+      ],
+      [
+        "Santé",
+        431,
+        "47%"
+      ],
+      [
+        "Énergie",
+        180,
+        "80%"
+      ],
+      [
+        "Transport",
+        595,
+        "60%"
+      ],
+      [
+        "Agriculture",
+        707,
+        "55%"
+      ],
+      [
+        "Technologie",
+        89,
+        "68%"
+      ]
+    ]
+  }
+}

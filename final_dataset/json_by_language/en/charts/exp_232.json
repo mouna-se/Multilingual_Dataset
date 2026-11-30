@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_232",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Tourism",
+  "title": "Tourism - Data Analysis",
+  "image_filename": "exp_232.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      38,
+      78,
+      67,
+      73,
+      25
+    ],
+    "x_values": [
+      27,
+      4,
+      85,
+      35,
+      28,
+      77,
+      99,
+      78
+    ],
+    "y_values": [
+      65,
+      13,
+      95,
+      112,
+      131,
+      97,
+      15,
+      113
+    ]
+  }
+}

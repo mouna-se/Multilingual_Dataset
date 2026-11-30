@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_158",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Agriculture",
+  "title": "Agriculture - Data Analysis",
+  "image_filename": "exp_158.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      25,
+      46,
+      23,
+      38,
+      99
+    ]
+  }
+}

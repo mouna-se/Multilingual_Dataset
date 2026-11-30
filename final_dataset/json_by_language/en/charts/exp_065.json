@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_065",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Agriculture",
+  "title": "Agriculture - Data Analysis",
+  "image_filename": "exp_065.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      51,
+      99,
+      94,
+      74,
+      81
+    ],
+    "x_values": [
+      98,
+      40,
+      18,
+      55,
+      70,
+      97,
+      16,
+      33
+    ],
+    "y_values": [
+      85,
+      18,
+      81,
+      90,
+      58,
+      57,
+      59,
+      49
+    ]
+  }
+}

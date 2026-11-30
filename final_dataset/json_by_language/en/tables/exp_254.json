@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_254",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Healthcare",
+  "title": "Healthcare - Statistics",
+  "image_filename": "exp_254.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        94,
+        "85%"
+      ],
+      [
+        "Health",
+        279,
+        "99%"
+      ],
+      [
+        "Energy",
+        400,
+        "81%"
+      ],
+      [
+        "Transport",
+        533,
+        "72%"
+      ],
+      [
+        "Agriculture",
+        715,
+        "55%"
+      ],
+      [
+        "Technology",
+        67,
+        "52%"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_016",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "الخدمات العامة",
+  "title": "الخدمات العامة - تحليل بياني",
+  "image_filename": "exp_016.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      94,
+      45,
+      46,
+      45,
+      25
+    ],
+    "x_values": [
+      25,
+      58,
+      52,
+      46,
+      37,
+      34,
+      58,
+      79
+    ],
+    "y_values": [
+      117,
+      82,
+      36,
+      13,
+      135,
+      64,
+      130,
+      28
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_013",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Commerce électronique",
+  "title": "Commerce électronique - Formulaire",
+  "image_filename": "exp_013.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Jean Martin"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_55@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_055"
+      },
+      {
+        "label": "Date",
+        "value": "2026/04/05"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "79%"
+      }
+    ]
+  }
+}

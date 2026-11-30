@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_126",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Finance",
+  "title": "Finance - Data Analysis",
+  "image_filename": "exp_126.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      34,
+      86,
+      67,
+      68,
+      43
+    ]
+  }
+}

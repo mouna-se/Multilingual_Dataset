@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_260",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Industrial Production",
+  "title": "Industrial Production - Data Analysis",
+  "image_filename": "exp_260.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      91,
+      88,
+      90,
+      72,
+      80
+    ],
+    "x_values": [
+      25,
+      5,
+      49,
+      51,
+      26,
+      65,
+      100,
+      51
+    ],
+    "y_values": [
+      96,
+      38,
+      149,
+      17,
+      66,
+      42,
+      138,
+      23
+    ]
+  }
+}

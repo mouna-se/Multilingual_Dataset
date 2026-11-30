@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_104",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "التكنولوجيا",
+  "title": "التكنولوجيا - استمارة",
+  "image_filename": "exp_104.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "أحمد محمد"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_146@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_146"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/03/20"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "81%"
+      }
+    ]
+  }
+}

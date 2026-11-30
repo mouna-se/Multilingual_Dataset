@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_161",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Sports",
+  "title": "Sports - Data Analysis",
+  "image_filename": "exp_161.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      31,
+      25,
+      82,
+      96,
+      47
+    ]
+  }
+}

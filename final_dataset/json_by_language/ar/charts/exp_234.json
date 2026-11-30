@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_234",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "رضا العملاء",
+  "title": "رضا العملاء - تحليل بياني",
+  "image_filename": "exp_234.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      67,
+      28,
+      45,
+      60,
+      54
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_227",
+  "image_type": "forms",
+  "language": "en",
+  "topic": "Technology",
+  "title": "Technology - Form",
+  "image_filename": "exp_227.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "User Name",
+        "value": "Alex Morgan"
+      },
+      {
+        "label": "Email Address",
+        "value": "user_269@example.com"
+      },
+      {
+        "label": "Identifier",
+        "value": "ID_269"
+      },
+      {
+        "label": "Date",
+        "value": "2026/01/03"
+      },
+      {
+        "label": "Status",
+        "value": "Approved"
+      },
+      {
+        "label": "Completion Rate",
+        "value": "99%"
+      }
+    ]
+  }
+}

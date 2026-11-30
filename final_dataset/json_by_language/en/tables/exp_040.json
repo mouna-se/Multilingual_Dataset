@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_040",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Environment",
+  "title": "Environment - Statistics",
+  "image_filename": "exp_040.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        168,
+        "96%"
+      ],
+      [
+        "Health",
+        807,
+        "56%"
+      ],
+      [
+        "Energy",
+        521,
+        "95%"
+      ],
+      [
+        "Transport",
+        537,
+        "55%"
+      ],
+      [
+        "Agriculture",
+        319,
+        "88%"
+      ],
+      [
+        "Technology",
+        864,
+        "61%"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_033",
+  "image_type": "forms",
+  "language": "en",
+  "topic": "Finance",
+  "title": "Finance - Form",
+  "image_filename": "exp_033.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "User Name",
+        "value": "Sarah Miller"
+      },
+      {
+        "label": "Email Address",
+        "value": "user_75@example.com"
+      },
+      {
+        "label": "Identifier",
+        "value": "ID_075"
+      },
+      {
+        "label": "Date",
+        "value": "2026/10/14"
+      },
+      {
+        "label": "Status",
+        "value": "Approved"
+      },
+      {
+        "label": "Completion Rate",
+        "value": "89%"
+      }
+    ]
+  }
+}

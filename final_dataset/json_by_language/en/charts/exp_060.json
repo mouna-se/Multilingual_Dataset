@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_060",
+  "image_type": "charts",
+  "language": "en",
+  "topic": "Finance",
+  "title": "Finance - Data Analysis",
+  "image_filename": "exp_060.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "Jan",
+      "Feb",
+      "Mar",
+      "Apr",
+      "May"
+    ],
+    "values": [
+      38,
+      98,
+      65,
+      41,
+      90
+    ]
+  }
+}

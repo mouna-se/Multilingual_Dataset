@@ -1,0 +1,27 @@
+{
+  "sample_id": "pilot_017",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "الخدمات العامة",
+  "title": "تطور درجات الحرارة",
+  "image_filename": "pilot_017.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      86,
+      73,
+      58,
+      66,
+      57
+    ]
+  }
+}

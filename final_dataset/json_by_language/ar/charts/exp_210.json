@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_210",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "الرياضة",
+  "title": "الرياضة - تحليل بياني",
+  "image_filename": "exp_210.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      99,
+      22,
+      57,
+      89,
+      38
+    ],
+    "x_values": [
+      25,
+      44,
+      36,
+      59,
+      63,
+      34,
+      3,
+      100
+    ],
+    "y_values": [
+      36,
+      77,
+      136,
+      30,
+      82,
+      20,
+      81,
+      71
+    ]
+  }
+}

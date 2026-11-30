@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_175",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Commerce électronique",
+  "title": "Commerce électronique - Formulaire",
+  "image_filename": "exp_175.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Sophie Bernard"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_217@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_217"
+      },
+      {
+        "label": "Date",
+        "value": "2026/04/06"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "76%"
+      }
+    ]
+  }
+}

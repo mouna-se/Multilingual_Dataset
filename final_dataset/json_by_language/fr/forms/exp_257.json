@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_257",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Tourisme",
+  "title": "Tourisme - Formulaire",
+  "image_filename": "exp_257.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Sophie Bernard"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_299@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_299"
+      },
+      {
+        "label": "Date",
+        "value": "2026/10/24"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "72%"
+      }
+    ]
+  }
+}

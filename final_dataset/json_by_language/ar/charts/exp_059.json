@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_059",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "المالية",
+  "title": "المالية - تحليل بياني",
+  "image_filename": "exp_059.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      94,
+      44,
+      89,
+      65,
+      79
+    ]
+  }
+}

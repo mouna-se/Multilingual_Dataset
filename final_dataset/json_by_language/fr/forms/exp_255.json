@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_255",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Production industrielle",
+  "title": "Production industrielle - Formulaire",
+  "image_filename": "exp_255.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Claire Dubois"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_297@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_297"
+      },
+      {
+        "label": "Date",
+        "value": "2026/06/24"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "85%"
+      }
+    ]
+  }
+}

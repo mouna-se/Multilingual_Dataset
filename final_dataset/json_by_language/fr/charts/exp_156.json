@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_156",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Commerce électronique",
+  "title": "Commerce électronique - Analyse des données",
+  "image_filename": "exp_156.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      26,
+      93,
+      81,
+      32,
+      81
+    ]
+  }
+}

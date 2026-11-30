@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_177",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "النقل",
+  "title": "النقل - تحليل بياني",
+  "image_filename": "exp_177.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      63,
+      87,
+      25,
+      62,
+      33
+    ],
+    "x_values": [
+      37,
+      56,
+      44,
+      37,
+      61,
+      6,
+      18,
+      8
+    ],
+    "y_values": [
+      122,
+      103,
+      44,
+      48,
+      43,
+      20,
+      78,
+      94
+    ]
+  }
+}

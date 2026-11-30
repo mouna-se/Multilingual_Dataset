@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_007",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Finance",
+  "title": "Finance - Statistiques",
+  "image_filename": "exp_007.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        88,
+        "80%"
+      ],
+      [
+        "Santé",
+        372,
+        "77%"
+      ],
+      [
+        "Énergie",
+        443,
+        "96%"
+      ],
+      [
+        "Transport",
+        133,
+        "48%"
+      ],
+      [
+        "Agriculture",
+        351,
+        "88%"
+      ],
+      [
+        "Technologie",
+        790,
+        "47%"
+      ]
+    ]
+  }
+}

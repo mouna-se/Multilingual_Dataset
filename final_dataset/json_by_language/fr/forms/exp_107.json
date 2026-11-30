@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_107",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Santé",
+  "title": "Santé - Formulaire",
+  "image_filename": "exp_107.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Jean Martin"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_149@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_149"
+      },
+      {
+        "label": "Date",
+        "value": "2026/02/09"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "84%"
+      }
+    ]
+  }
+}

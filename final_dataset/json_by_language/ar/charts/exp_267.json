@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_267",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "الإحصاء السكاني",
+  "title": "الإحصاء السكاني - تحليل بياني",
+  "image_filename": "exp_267.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      28,
+      58,
+      20,
+      37,
+      45
+    ]
+  }
+}

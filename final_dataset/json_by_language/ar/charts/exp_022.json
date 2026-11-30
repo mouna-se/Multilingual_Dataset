@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_022",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "النقل",
+  "title": "النقل - تحليل بياني",
+  "image_filename": "exp_022.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      80,
+      35,
+      100,
+      98,
+      71
+    ]
+  }
+}

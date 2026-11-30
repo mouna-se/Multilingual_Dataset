@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_061",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Telecommunications",
+  "title": "Telecommunications - Statistics",
+  "image_filename": "exp_061.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        751,
+        "58%"
+      ],
+      [
+        "Health",
+        487,
+        "89%"
+      ],
+      [
+        "Energy",
+        756,
+        "49%"
+      ],
+      [
+        "Transport",
+        733,
+        "83%"
+      ],
+      [
+        "Agriculture",
+        772,
+        "92%"
+      ],
+      [
+        "Technology",
+        857,
+        "52%"
+      ]
+    ]
+  }
+}

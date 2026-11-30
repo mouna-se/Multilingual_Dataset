@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_073",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "الطاقة",
+  "title": "الطاقة - استمارة",
+  "image_filename": "exp_073.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "سارة علي"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_115@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_115"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/04/25"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "67%"
+      }
+    ]
+  }
+}

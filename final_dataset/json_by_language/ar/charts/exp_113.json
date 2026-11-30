@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_113",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "الزراعة",
+  "title": "الزراعة - تحليل بياني",
+  "image_filename": "exp_113.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      94,
+      84,
+      89,
+      56,
+      73
+    ],
+    "x_values": [
+      70,
+      69,
+      54,
+      75,
+      36,
+      25,
+      84,
+      8
+    ],
+    "y_values": [
+      16,
+      144,
+      32,
+      55,
+      54,
+      70,
+      34,
+      26
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_106",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "الطاقة",
+  "title": "الطاقة - تحليل بياني",
+  "image_filename": "exp_106.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      71,
+      24,
+      71,
+      64,
+      56
+    ],
+    "x_values": [
+      35,
+      14,
+      25,
+      64,
+      81,
+      10,
+      33,
+      69
+    ],
+    "y_values": [
+      66,
+      116,
+      91,
+      114,
+      13,
+      106,
+      96,
+      86
+    ]
+  }
+}

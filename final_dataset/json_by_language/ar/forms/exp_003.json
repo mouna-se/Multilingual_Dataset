@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_003",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "الزراعة",
+  "title": "الزراعة - استمارة",
+  "image_filename": "exp_003.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "سارة علي"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_45@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_045"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/07/16"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "76%"
+      }
+    ]
+  }
+}

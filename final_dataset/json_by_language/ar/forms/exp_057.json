@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_057",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "البحث العلمي",
+  "title": "البحث العلمي - استمارة",
+  "image_filename": "exp_057.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "سارة علي"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_99@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_099"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/07/07"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "98%"
+      }
+    ]
+  }
+}

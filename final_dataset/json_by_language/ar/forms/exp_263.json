@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_263",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "الخدمات العامة",
+  "title": "الخدمات العامة - استمارة",
+  "image_filename": "exp_263.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "أحمد محمد"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_305@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_305"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/10/19"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "85%"
+      }
+    ]
+  }
+}

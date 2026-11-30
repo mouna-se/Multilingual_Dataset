@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_202",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Commerce électronique",
+  "title": "Commerce électronique - Statistiques",
+  "image_filename": "exp_202.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        789,
+        "95%"
+      ],
+      [
+        "Santé",
+        827,
+        "82%"
+      ],
+      [
+        "Énergie",
+        824,
+        "74%"
+      ],
+      [
+        "Transport",
+        716,
+        "49%"
+      ],
+      [
+        "Agriculture",
+        438,
+        "67%"
+      ],
+      [
+        "Technologie",
+        413,
+        "51%"
+      ]
+    ]
+  }
+}

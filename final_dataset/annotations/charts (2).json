@@ -1,0 +1,3182 @@
+[
+  {
+    "sample_id": "pilot_005",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Environnement",
+    "title": "Répartition des clients",
+    "image_filename": "pilot_005.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        99,
+        52,
+        65,
+        87,
+        23
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_006",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "النقل",
+    "title": "مؤشرات الإنتاج",
+    "image_filename": "pilot_006.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        93,
+        30,
+        82,
+        53,
+        24
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_010",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Météo",
+    "title": "Évolution des températures",
+    "image_filename": "pilot_010.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        93,
+        24,
+        74,
+        81,
+        93
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_012",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "التجارة الإلكترونية",
+    "title": "توزيع العملاء",
+    "image_filename": "pilot_012.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        80,
+        54,
+        87,
+        64,
+        38
+      ],
+      "x_values": [
+        49,
+        2,
+        48,
+        62,
+        36,
+        83,
+        59,
+        89
+      ],
+      "y_values": [
+        68,
+        10,
+        47,
+        122,
+        104,
+        51,
+        96,
+        63
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_014",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Population Statistics",
+    "title": "Performance Analysis",
+    "image_filename": "pilot_014.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        33,
+        98,
+        87,
+        51,
+        54
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_017",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الخدمات العامة",
+    "title": "تطور درجات الحرارة",
+    "image_filename": "pilot_017.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        86,
+        73,
+        58,
+        66,
+        57
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_018",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Industrial Production",
+    "title": "Study and Results Relationship",
+    "image_filename": "pilot_018.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        43,
+        35,
+        77,
+        62,
+        50
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_012",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الطاقة",
+    "title": "الطاقة - تحليل بياني",
+    "image_filename": "exp_012.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        37,
+        76,
+        91,
+        58,
+        81
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_014",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Customer Satisfaction",
+    "title": "Customer Satisfaction - Data Analysis",
+    "image_filename": "exp_014.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        91,
+        21,
+        80,
+        86,
+        58
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_016",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الخدمات العامة",
+    "title": "الخدمات العامة - تحليل بياني",
+    "image_filename": "exp_016.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        94,
+        45,
+        46,
+        45,
+        25
+      ],
+      "x_values": [
+        25,
+        58,
+        52,
+        46,
+        37,
+        34,
+        58,
+        79
+      ],
+      "y_values": [
+        117,
+        82,
+        36,
+        13,
+        135,
+        64,
+        130,
+        28
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_017",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Transportation",
+    "title": "Transportation - Data Analysis",
+    "image_filename": "exp_017.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        48,
+        30,
+        78,
+        22,
+        37
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_019",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Population Statistics",
+    "title": "Population Statistics - Data Analysis",
+    "image_filename": "exp_019.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        83,
+        43,
+        91,
+        47,
+        61
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_020",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Transportation",
+    "title": "Transportation - Data Analysis",
+    "image_filename": "exp_020.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        93,
+        42,
+        28,
+        50,
+        79
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_021",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "التعليم",
+    "title": "التعليم - تحليل بياني",
+    "image_filename": "exp_021.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        76,
+        76,
+        57,
+        52,
+        81
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_022",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "النقل",
+    "title": "النقل - تحليل بياني",
+    "image_filename": "exp_022.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        80,
+        35,
+        100,
+        98,
+        71
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_026",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Finance",
+    "title": "Finance - Data Analysis",
+    "image_filename": "exp_026.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        79,
+        84,
+        34,
+        97,
+        94
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_037",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Environnement",
+    "title": "Environnement - Analyse des données",
+    "image_filename": "exp_037.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        38,
+        76,
+        64,
+        96,
+        40
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_038",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Santé",
+    "title": "Santé - Analyse des données",
+    "image_filename": "exp_038.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        54,
+        70,
+        89,
+        73,
+        67
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_039",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Télécommunications",
+    "title": "Télécommunications - Analyse des données",
+    "image_filename": "exp_039.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        84,
+        78,
+        63,
+        91,
+        88
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_053",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Scientific Research",
+    "title": "Scientific Research - Data Analysis",
+    "image_filename": "exp_053.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        88,
+        85,
+        89,
+        36,
+        83
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_056",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الإحصاء السكاني",
+    "title": "الإحصاء السكاني - تحليل بياني",
+    "image_filename": "exp_056.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        65,
+        93,
+        25,
+        65,
+        73
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_058",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الخدمات اللوجستية",
+    "title": "الخدمات اللوجستية - تحليل بياني",
+    "image_filename": "exp_058.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        38,
+        78,
+        78,
+        42,
+        70
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_059",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "المالية",
+    "title": "المالية - تحليل بياني",
+    "image_filename": "exp_059.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        94,
+        44,
+        89,
+        65,
+        79
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_060",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Finance",
+    "title": "Finance - Data Analysis",
+    "image_filename": "exp_060.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        38,
+        98,
+        65,
+        41,
+        90
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_065",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Agriculture",
+    "title": "Agriculture - Data Analysis",
+    "image_filename": "exp_065.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        51,
+        99,
+        94,
+        74,
+        81
+      ],
+      "x_values": [
+        98,
+        40,
+        18,
+        55,
+        70,
+        97,
+        16,
+        33
+      ],
+      "y_values": [
+        85,
+        18,
+        81,
+        90,
+        58,
+        57,
+        59,
+        49
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_070",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Transportation",
+    "title": "Transportation - Data Analysis",
+    "image_filename": "exp_070.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        81,
+        94,
+        99,
+        58,
+        79
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_071",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الإحصاء السكاني",
+    "title": "الإحصاء السكاني - تحليل بياني",
+    "image_filename": "exp_071.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        23,
+        55,
+        22,
+        81,
+        90
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_075",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "التكنولوجيا",
+    "title": "التكنولوجيا - تحليل بياني",
+    "image_filename": "exp_075.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        50,
+        43,
+        41,
+        46,
+        71
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_077",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Éducation",
+    "title": "Éducation - Analyse des données",
+    "image_filename": "exp_077.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        56,
+        43,
+        88,
+        90,
+        75
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_083",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Agriculture",
+    "title": "Agriculture - Analyse des données",
+    "image_filename": "exp_083.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        51,
+        48,
+        96,
+        58,
+        92
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_084",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Recherche scientifique",
+    "title": "Recherche scientifique - Analyse des données",
+    "image_filename": "exp_084.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        93,
+        27,
+        93,
+        96,
+        78
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_085",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "E-commerce",
+    "title": "E-commerce - Data Analysis",
+    "image_filename": "exp_085.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        25,
+        99,
+        94,
+        92,
+        32
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_086",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Finance",
+    "title": "Finance - Analyse des données",
+    "image_filename": "exp_086.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        50,
+        71,
+        85,
+        66,
+        37
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_087",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "البيئة",
+    "title": "البيئة - تحليل بياني",
+    "image_filename": "exp_087.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        95,
+        86,
+        54,
+        25,
+        71
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_091",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "التعليم",
+    "title": "التعليم - تحليل بياني",
+    "image_filename": "exp_091.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        83,
+        65,
+        81,
+        61,
+        98
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_094",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Statistiques démographiques",
+    "title": "Statistiques démographiques - Analyse des données",
+    "image_filename": "exp_094.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        93,
+        74,
+        87,
+        27,
+        75
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_101",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Technologie",
+    "title": "Technologie - Analyse des données",
+    "image_filename": "exp_101.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        43,
+        25,
+        22,
+        48,
+        38
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_103",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الطقس",
+    "title": "الطقس - تحليل بياني",
+    "image_filename": "exp_103.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        74,
+        86,
+        20,
+        76,
+        23
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_106",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الطاقة",
+    "title": "الطاقة - تحليل بياني",
+    "image_filename": "exp_106.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        71,
+        24,
+        71,
+        64,
+        56
+      ],
+      "x_values": [
+        35,
+        14,
+        25,
+        64,
+        81,
+        10,
+        33,
+        69
+      ],
+      "y_values": [
+        66,
+        116,
+        91,
+        114,
+        13,
+        106,
+        96,
+        86
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_113",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الزراعة",
+    "title": "الزراعة - تحليل بياني",
+    "image_filename": "exp_113.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        94,
+        84,
+        89,
+        56,
+        73
+      ],
+      "x_values": [
+        70,
+        69,
+        54,
+        75,
+        36,
+        25,
+        84,
+        8
+      ],
+      "y_values": [
+        16,
+        144,
+        32,
+        55,
+        54,
+        70,
+        34,
+        26
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_116",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Logistics",
+    "title": "Logistics - Data Analysis",
+    "image_filename": "exp_116.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        48,
+        33,
+        27,
+        73,
+        92
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_118",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Transportation",
+    "title": "Transportation - Data Analysis",
+    "image_filename": "exp_118.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        35,
+        84,
+        63,
+        71,
+        42
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_119",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "التكنولوجيا",
+    "title": "التكنولوجيا - تحليل بياني",
+    "image_filename": "exp_119.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        86,
+        46,
+        90,
+        41,
+        49
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_122",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Services publics",
+    "title": "Services publics - Analyse des données",
+    "image_filename": "exp_122.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        32,
+        58,
+        52,
+        79,
+        82
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_126",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Finance",
+    "title": "Finance - Data Analysis",
+    "image_filename": "exp_126.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        34,
+        86,
+        67,
+        68,
+        43
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_127",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الطاقة",
+    "title": "الطاقة - تحليل بياني",
+    "image_filename": "exp_127.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        52,
+        86,
+        99,
+        42,
+        91
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_130",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Transportation",
+    "title": "Transportation - Data Analysis",
+    "image_filename": "exp_130.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        65,
+        44,
+        47,
+        58,
+        65
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_133",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Technology",
+    "title": "Technology - Data Analysis",
+    "image_filename": "exp_133.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        76,
+        50,
+        26,
+        93,
+        84
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_135",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Sport",
+    "title": "Sport - Analyse des données",
+    "image_filename": "exp_135.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        47,
+        83,
+        73,
+        94,
+        44
+      ],
+      "x_values": [
+        91,
+        52,
+        6,
+        55,
+        83,
+        77,
+        94,
+        39
+      ],
+      "y_values": [
+        80,
+        33,
+        41,
+        36,
+        101,
+        114,
+        104,
+        150
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_139",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Business",
+    "title": "Business - Data Analysis",
+    "image_filename": "exp_139.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        94,
+        33,
+        27,
+        62,
+        63
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_142",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الطاقة",
+    "title": "الطاقة - تحليل بياني",
+    "image_filename": "exp_142.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        55,
+        20,
+        50,
+        61,
+        62
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_144",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "التجارة الإلكترونية",
+    "title": "التجارة الإلكترونية - تحليل بياني",
+    "image_filename": "exp_144.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        63,
+        73,
+        90,
+        77,
+        33
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_150",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Technology",
+    "title": "Technology - Data Analysis",
+    "image_filename": "exp_150.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        67,
+        58,
+        31,
+        79,
+        59
+      ],
+      "x_values": [
+        55,
+        43,
+        55,
+        36,
+        88,
+        30,
+        48,
+        24
+      ],
+      "y_values": [
+        42,
+        111,
+        57,
+        53,
+        78,
+        126,
+        61,
+        76
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_151",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Healthcare",
+    "title": "Healthcare - Data Analysis",
+    "image_filename": "exp_151.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        91,
+        79,
+        42,
+        58,
+        91
+      ],
+      "x_values": [
+        35,
+        68,
+        29,
+        4,
+        40,
+        20,
+        59,
+        70
+      ],
+      "y_values": [
+        63,
+        65,
+        134,
+        138,
+        81,
+        92,
+        98,
+        69
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_153",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Environnement",
+    "title": "Environnement - Analyse des données",
+    "image_filename": "exp_153.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        96,
+        70,
+        25,
+        45,
+        46
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_155",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Statistiques démographiques",
+    "title": "Statistiques démographiques - Analyse des données",
+    "image_filename": "exp_155.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        89,
+        21,
+        36,
+        40,
+        22
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_156",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Commerce électronique",
+    "title": "Commerce électronique - Analyse des données",
+    "image_filename": "exp_156.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        26,
+        93,
+        81,
+        32,
+        81
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_157",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الاتصالات",
+    "title": "الاتصالات - تحليل بياني",
+    "image_filename": "exp_157.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        64,
+        70,
+        55,
+        59,
+        21
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_158",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Agriculture",
+    "title": "Agriculture - Data Analysis",
+    "image_filename": "exp_158.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        25,
+        46,
+        23,
+        38,
+        99
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_161",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Sports",
+    "title": "Sports - Data Analysis",
+    "image_filename": "exp_161.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        31,
+        25,
+        82,
+        96,
+        47
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_167",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Statistiques démographiques",
+    "title": "Statistiques démographiques - Analyse des données",
+    "image_filename": "exp_167.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        91,
+        22,
+        41,
+        93,
+        56
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_169",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Healthcare",
+    "title": "Healthcare - Data Analysis",
+    "image_filename": "exp_169.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        92,
+        65,
+        50,
+        22,
+        60
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_170",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Recherche scientifique",
+    "title": "Recherche scientifique - Analyse des données",
+    "image_filename": "exp_170.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        70,
+        97,
+        25,
+        94,
+        27
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_171",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Tourisme",
+    "title": "Tourisme - Analyse des données",
+    "image_filename": "exp_171.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        39,
+        72,
+        48,
+        56,
+        22
+      ],
+      "x_values": [
+        25,
+        54,
+        70,
+        66,
+        40,
+        21,
+        45,
+        56
+      ],
+      "y_values": [
+        143,
+        65,
+        96,
+        128,
+        129,
+        61,
+        85,
+        37
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_172",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Sport",
+    "title": "Sport - Analyse des données",
+    "image_filename": "exp_172.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        86,
+        65,
+        73,
+        58,
+        89
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_173",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Population Statistics",
+    "title": "Population Statistics - Data Analysis",
+    "image_filename": "exp_173.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        25,
+        100,
+        62,
+        32,
+        56
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_177",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "النقل",
+    "title": "النقل - تحليل بياني",
+    "image_filename": "exp_177.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        63,
+        87,
+        25,
+        62,
+        33
+      ],
+      "x_values": [
+        37,
+        56,
+        44,
+        37,
+        61,
+        6,
+        18,
+        8
+      ],
+      "y_values": [
+        122,
+        103,
+        44,
+        48,
+        43,
+        20,
+        78,
+        94
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_183",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Environnement",
+    "title": "Environnement - Analyse des données",
+    "image_filename": "exp_183.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        50,
+        42,
+        97,
+        37,
+        44
+      ],
+      "x_values": [
+        48,
+        98,
+        19,
+        2,
+        80,
+        24,
+        4,
+        69
+      ],
+      "y_values": [
+        80,
+        140,
+        71,
+        64,
+        143,
+        84,
+        82,
+        35
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_186",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Recherche scientifique",
+    "title": "Recherche scientifique - Analyse des données",
+    "image_filename": "exp_186.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        48,
+        93,
+        48,
+        48,
+        79
+      ],
+      "x_values": [
+        73,
+        78,
+        90,
+        59,
+        100,
+        19,
+        10,
+        75
+      ],
+      "y_values": [
+        43,
+        88,
+        114,
+        89,
+        102,
+        113,
+        61,
+        32
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_187",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Satisfaction client",
+    "title": "Satisfaction client - Analyse des données",
+    "image_filename": "exp_187.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        87,
+        37,
+        48,
+        88,
+        75
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_190",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الطقس",
+    "title": "الطقس - تحليل بياني",
+    "image_filename": "exp_190.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        55,
+        35,
+        49,
+        30,
+        29
+      ],
+      "x_values": [
+        35,
+        36,
+        21,
+        54,
+        21,
+        65,
+        16,
+        41
+      ],
+      "y_values": [
+        79,
+        105,
+        102,
+        28,
+        69,
+        79,
+        124,
+        127
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_194",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "E-commerce",
+    "title": "E-commerce - Data Analysis",
+    "image_filename": "exp_194.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        67,
+        83,
+        65,
+        30,
+        68
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_197",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Healthcare",
+    "title": "Healthcare - Data Analysis",
+    "image_filename": "exp_197.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        35,
+        44,
+        39,
+        73,
+        33
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_199",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Recherche scientifique",
+    "title": "Recherche scientifique - Analyse des données",
+    "image_filename": "exp_199.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        88,
+        33,
+        65,
+        28,
+        50
+      ],
+      "x_values": [
+        77,
+        84,
+        70,
+        22,
+        81,
+        34,
+        35,
+        95
+      ],
+      "y_values": [
+        100,
+        45,
+        13,
+        53,
+        69,
+        140,
+        138,
+        67
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_201",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Transport",
+    "title": "Transport - Analyse des données",
+    "image_filename": "exp_201.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        87,
+        60,
+        74,
+        26,
+        77
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_203",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Recherche scientifique",
+    "title": "Recherche scientifique - Analyse des données",
+    "image_filename": "exp_203.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        36,
+        56,
+        80,
+        28,
+        77
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_206",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "البيئة",
+    "title": "البيئة - تحليل بياني",
+    "image_filename": "exp_206.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        73,
+        81,
+        45,
+        79,
+        33
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_209",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Statistiques démographiques",
+    "title": "Statistiques démographiques - Analyse des données",
+    "image_filename": "exp_209.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        76,
+        68,
+        93,
+        95,
+        78
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_210",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الرياضة",
+    "title": "الرياضة - تحليل بياني",
+    "image_filename": "exp_210.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        99,
+        22,
+        57,
+        89,
+        38
+      ],
+      "x_values": [
+        25,
+        44,
+        36,
+        59,
+        63,
+        34,
+        3,
+        100
+      ],
+      "y_values": [
+        36,
+        77,
+        136,
+        30,
+        82,
+        20,
+        81,
+        71
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_219",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Production industrielle",
+    "title": "Production industrielle - Analyse des données",
+    "image_filename": "exp_219.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        75,
+        23,
+        42,
+        24,
+        89
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_222",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Services publics",
+    "title": "Services publics - Analyse des données",
+    "image_filename": "exp_222.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        99,
+        57,
+        89,
+        44,
+        86
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_224",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Environment",
+    "title": "Environment - Data Analysis",
+    "image_filename": "exp_224.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        28,
+        89,
+        32,
+        77,
+        44
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_228",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Environnement",
+    "title": "Environnement - Analyse des données",
+    "image_filename": "exp_228.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        42,
+        65,
+        30,
+        96,
+        58
+      ],
+      "x_values": [
+        3,
+        75,
+        83,
+        18,
+        6,
+        62,
+        70,
+        38
+      ],
+      "y_values": [
+        78,
+        143,
+        75,
+        121,
+        97,
+        57,
+        130,
+        23
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_229",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Télécommunications",
+    "title": "Télécommunications - Analyse des données",
+    "image_filename": "exp_229.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        81,
+        65,
+        63,
+        42,
+        67
+      ],
+      "x_values": [
+        68,
+        71,
+        86,
+        62,
+        13,
+        10,
+        85,
+        53
+      ],
+      "y_values": [
+        37,
+        117,
+        38,
+        100,
+        120,
+        32,
+        91,
+        86
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_232",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Tourism",
+    "title": "Tourism - Data Analysis",
+    "image_filename": "exp_232.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        38,
+        78,
+        67,
+        73,
+        25
+      ],
+      "x_values": [
+        27,
+        4,
+        85,
+        35,
+        28,
+        77,
+        99,
+        78
+      ],
+      "y_values": [
+        65,
+        13,
+        95,
+        112,
+        131,
+        97,
+        15,
+        113
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_234",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "رضا العملاء",
+    "title": "رضا العملاء - تحليل بياني",
+    "image_filename": "exp_234.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        67,
+        28,
+        45,
+        60,
+        54
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_236",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Healthcare",
+    "title": "Healthcare - Data Analysis",
+    "image_filename": "exp_236.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        57,
+        83,
+        55,
+        25,
+        81
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_237",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الطقس",
+    "title": "الطقس - تحليل بياني",
+    "image_filename": "exp_237.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        72,
+        65,
+        26,
+        82,
+        43
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_238",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Satisfaction client",
+    "title": "Satisfaction client - Analyse des données",
+    "image_filename": "exp_238.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        59,
+        77,
+        30,
+        100,
+        53
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_242",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Public Services",
+    "title": "Public Services - Data Analysis",
+    "image_filename": "exp_242.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        24,
+        55,
+        67,
+        33,
+        78
+      ],
+      "x_values": [
+        39,
+        65,
+        19,
+        61,
+        17,
+        23,
+        10,
+        42
+      ],
+      "y_values": [
+        94,
+        43,
+        25,
+        65,
+        68,
+        90,
+        141,
+        84
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_247",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الخدمات اللوجستية",
+    "title": "الخدمات اللوجستية - تحليل بياني",
+    "image_filename": "exp_247.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        54,
+        43,
+        30,
+        76,
+        20
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_256",
+    "image_type": "charts",
+    "language": "fr",
+    "topic": "Technologie",
+    "title": "Technologie - Analyse des données",
+    "image_filename": "exp_256.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Fév",
+        "Mar",
+        "Avr",
+        "Mai"
+      ],
+      "values": [
+        46,
+        90,
+        87,
+        43,
+        99
+      ],
+      "x_values": [
+        23,
+        41,
+        95,
+        59,
+        60,
+        60,
+        80,
+        67
+      ],
+      "y_values": [
+        13,
+        80,
+        88,
+        123,
+        44,
+        14,
+        130,
+        118
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_260",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Industrial Production",
+    "title": "Industrial Production - Data Analysis",
+    "image_filename": "exp_260.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        91,
+        88,
+        90,
+        72,
+        80
+      ],
+      "x_values": [
+        25,
+        5,
+        49,
+        51,
+        26,
+        65,
+        100,
+        51
+      ],
+      "y_values": [
+        96,
+        38,
+        149,
+        17,
+        66,
+        42,
+        138,
+        23
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_262",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "السياحة",
+    "title": "السياحة - تحليل بياني",
+    "image_filename": "exp_262.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        37,
+        46,
+        74,
+        84,
+        77
+      ],
+      "x_values": [
+        8,
+        30,
+        86,
+        93,
+        40,
+        32,
+        75,
+        95
+      ],
+      "y_values": [
+        68,
+        22,
+        23,
+        84,
+        77,
+        32,
+        86,
+        109
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_264",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الطقس",
+    "title": "الطقس - تحليل بياني",
+    "image_filename": "exp_264.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        75,
+        87,
+        44,
+        55,
+        99
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_267",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الإحصاء السكاني",
+    "title": "الإحصاء السكاني - تحليل بياني",
+    "image_filename": "exp_267.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "line",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        28,
+        58,
+        20,
+        37,
+        45
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_268",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الزراعة",
+    "title": "الزراعة - تحليل بياني",
+    "image_filename": "exp_268.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "bar",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        90,
+        28,
+        44,
+        53,
+        40
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_276",
+    "image_type": "charts",
+    "language": "ar",
+    "topic": "الطاقة",
+    "title": "الطاقة - تحليل بياني",
+    "image_filename": "exp_276.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "pie",
+      "labels": [
+        "يناير",
+        "فبراير",
+        "مارس",
+        "أبريل",
+        "مايو"
+      ],
+      "values": [
+        26,
+        78,
+        71,
+        73,
+        41
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_277",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Finance",
+    "title": "Finance - Data Analysis",
+    "image_filename": "exp_277.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        42,
+        25,
+        88,
+        98,
+        96
+      ],
+      "x_values": [
+        52,
+        80,
+        9,
+        28,
+        100,
+        95,
+        37,
+        15
+      ],
+      "y_values": [
+        98,
+        51,
+        100,
+        54,
+        61,
+        93,
+        96,
+        10
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_278",
+    "image_type": "charts",
+    "language": "en",
+    "topic": "Education",
+    "title": "Education - Data Analysis",
+    "image_filename": "exp_278.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "chart_type": "scatter",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May"
+      ],
+      "values": [
+        77,
+        85,
+        100,
+        31,
+        76
+      ],
+      "x_values": [
+        70,
+        42,
+        14,
+        54,
+        35,
+        12,
+        96,
+        66
+      ],
+      "y_values": [
+        101,
+        70,
+        132,
+        53,
+        137,
+        133,
+        71,
+        137
+      ]
+    }
+  }
+]

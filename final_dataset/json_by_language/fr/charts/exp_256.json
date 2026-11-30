@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_256",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Technologie",
+  "title": "Technologie - Analyse des données",
+  "image_filename": "exp_256.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      46,
+      90,
+      87,
+      43,
+      99
+    ],
+    "x_values": [
+      23,
+      41,
+      95,
+      59,
+      60,
+      60,
+      80,
+      67
+    ],
+    "y_values": [
+      13,
+      80,
+      88,
+      123,
+      44,
+      14,
+      130,
+      118
+    ]
+  }
+}

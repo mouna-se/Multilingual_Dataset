@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_250",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Santé",
+  "title": "Santé - Statistiques",
+  "image_filename": "exp_250.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        806,
+        "98%"
+      ],
+      [
+        "Santé",
+        168,
+        "65%"
+      ],
+      [
+        "Énergie",
+        803,
+        "57%"
+      ],
+      [
+        "Transport",
+        319,
+        "80%"
+      ],
+      [
+        "Agriculture",
+        173,
+        "82%"
+      ],
+      [
+        "Technologie",
+        700,
+        "65%"
+      ]
+    ]
+  }
+}

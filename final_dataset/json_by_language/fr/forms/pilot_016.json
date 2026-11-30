@@ -1,0 +1,38 @@
+{
+  "sample_id": "pilot_016",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Télécommunications",
+  "title": "Demande de maintenance",
+  "image_filename": "pilot_016.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Sophie Bernard"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_16@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_016"
+      },
+      {
+        "label": "Date",
+        "value": "2026/08/16"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "78%"
+      }
+    ]
+  }
+}

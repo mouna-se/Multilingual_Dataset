@@ -1,0 +1,3764 @@
+[
+  {
+    "sample_id": "pilot_001",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Éducation",
+    "title": "Formulaire d'inscription",
+    "image_filename": "pilot_001.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Jean Martin"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_1@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_001"
+        },
+        {
+          "label": "Date",
+          "value": "2026/10/28"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "64%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_003",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الأعمال",
+    "title": "استمارة متابعة مشروع",
+    "image_filename": "pilot_003.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_3@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_003"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/10/18"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "68%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_007",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Agriculture",
+    "title": "Student Registration Form",
+    "image_filename": "pilot_007.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_7@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_007"
+        },
+        {
+          "label": "Date",
+          "value": "2026/03/13"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "63%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_008",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Technology",
+    "title": "Service Evaluation Form",
+    "image_filename": "pilot_008.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Alex Morgan"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_8@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_008"
+        },
+        {
+          "label": "Date",
+          "value": "2026/06/13"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "68%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_011",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "السياحة",
+    "title": "استمارة بيانات بحث",
+    "image_filename": "pilot_011.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_11@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_011"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/09/28"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "89%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_016",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Télécommunications",
+    "title": "Demande de maintenance",
+    "image_filename": "pilot_016.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_16@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_016"
+        },
+        {
+          "label": "Date",
+          "value": "2026/08/16"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "78%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_001",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الرياضة",
+    "title": "الرياضة - استمارة",
+    "image_filename": "exp_001.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_43@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_043"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/05/23"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "69%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_003",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الزراعة",
+    "title": "الزراعة - استمارة",
+    "image_filename": "exp_003.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_45@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_045"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/07/16"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "76%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_004",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Sport",
+    "title": "Sport - Formulaire",
+    "image_filename": "exp_004.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Jean Martin"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_46@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_046"
+        },
+        {
+          "label": "Date",
+          "value": "2026/07/02"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "97%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_005",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Logistics",
+    "title": "Logistics - Form",
+    "image_filename": "exp_005.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_47@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_047"
+        },
+        {
+          "label": "Date",
+          "value": "2026/02/14"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "95%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_006",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "السياحة",
+    "title": "السياحة - استمارة",
+    "image_filename": "exp_006.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "مريم خالد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_48@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_048"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/06/05"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "95%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_011",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Agriculture",
+    "title": "Agriculture - Form",
+    "image_filename": "exp_011.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "John Carter"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_53@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_053"
+        },
+        {
+          "label": "Date",
+          "value": "2026/04/15"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "92%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_013",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Commerce électronique",
+    "title": "Commerce électronique - Formulaire",
+    "image_filename": "exp_013.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Jean Martin"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_55@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_055"
+        },
+        {
+          "label": "Date",
+          "value": "2026/04/05"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "79%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_018",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Customer Satisfaction",
+    "title": "Customer Satisfaction - Form",
+    "image_filename": "exp_018.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_60@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_060"
+        },
+        {
+          "label": "Date",
+          "value": "2026/05/19"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "69%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_027",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Customer Satisfaction",
+    "title": "Customer Satisfaction - Form",
+    "image_filename": "exp_027.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "John Carter"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_69@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_069"
+        },
+        {
+          "label": "Date",
+          "value": "2026/01/04"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "70%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_028",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Sport",
+    "title": "Sport - Formulaire",
+    "image_filename": "exp_028.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Jean Martin"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_70@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_070"
+        },
+        {
+          "label": "Date",
+          "value": "2026/05/23"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "89%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_029",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Production industrielle",
+    "title": "Production industrielle - Formulaire",
+    "image_filename": "exp_029.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_71@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_071"
+        },
+        {
+          "label": "Date",
+          "value": "2026/09/20"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "60%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_031",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الطقس",
+    "title": "الطقس - استمارة",
+    "image_filename": "exp_031.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_73@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_073"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/02/17"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "90%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_032",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Energy",
+    "title": "Energy - Form",
+    "image_filename": "exp_032.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "John Carter"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_74@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_074"
+        },
+        {
+          "label": "Date",
+          "value": "2026/09/28"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "67%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_033",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Finance",
+    "title": "Finance - Form",
+    "image_filename": "exp_033.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_75@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_075"
+        },
+        {
+          "label": "Date",
+          "value": "2026/10/14"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "89%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_034",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الإنتاج الصناعي",
+    "title": "الإنتاج الصناعي - استمارة",
+    "image_filename": "exp_034.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_76@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_076"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/08/13"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "72%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_035",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Météo",
+    "title": "Météo - Formulaire",
+    "image_filename": "exp_035.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_77@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_077"
+        },
+        {
+          "label": "Date",
+          "value": "2026/06/07"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "75%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_036",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الاتصالات",
+    "title": "الاتصالات - استمارة",
+    "image_filename": "exp_036.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_78@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_078"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/02/10"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "76%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_041",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "السياحة",
+    "title": "السياحة - استمارة",
+    "image_filename": "exp_041.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_83@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_083"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/08/03"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "68%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_044",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Sports",
+    "title": "Sports - Form",
+    "image_filename": "exp_044.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Alex Morgan"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_86@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_086"
+        },
+        {
+          "label": "Date",
+          "value": "2026/09/27"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "80%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_047",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Environment",
+    "title": "Environment - Form",
+    "image_filename": "exp_047.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Alex Morgan"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_89@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_089"
+        },
+        {
+          "label": "Date",
+          "value": "2026/10/23"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "76%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_048",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Énergie",
+    "title": "Énergie - Formulaire",
+    "image_filename": "exp_048.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Jean Martin"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_90@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_090"
+        },
+        {
+          "label": "Date",
+          "value": "2026/12/03"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "90%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_049",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Sports",
+    "title": "Sports - Form",
+    "image_filename": "exp_049.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Alex Morgan"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_91@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_091"
+        },
+        {
+          "label": "Date",
+          "value": "2026/10/06"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "70%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_050",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Healthcare",
+    "title": "Healthcare - Form",
+    "image_filename": "exp_050.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_92@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_092"
+        },
+        {
+          "label": "Date",
+          "value": "2026/09/19"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "95%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_051",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الإنتاج الصناعي",
+    "title": "الإنتاج الصناعي - استمارة",
+    "image_filename": "exp_051.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_93@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_093"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/10/24"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "82%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_052",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Commerce",
+    "title": "Commerce - Formulaire",
+    "image_filename": "exp_052.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Claire Dubois"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_94@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_094"
+        },
+        {
+          "label": "Date",
+          "value": "2026/03/04"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "77%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_057",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "البحث العلمي",
+    "title": "البحث العلمي - استمارة",
+    "image_filename": "exp_057.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_99@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_099"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/07/07"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "98%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_066",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Tourism",
+    "title": "Tourism - Form",
+    "image_filename": "exp_066.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Alex Morgan"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_108@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_108"
+        },
+        {
+          "label": "Date",
+          "value": "2026/12/27"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "65%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_067",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Services publics",
+    "title": "Services publics - Formulaire",
+    "image_filename": "exp_067.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_109@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_109"
+        },
+        {
+          "label": "Date",
+          "value": "2026/04/15"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "88%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_068",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Recherche scientifique",
+    "title": "Recherche scientifique - Formulaire",
+    "image_filename": "exp_068.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_110@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_110"
+        },
+        {
+          "label": "Date",
+          "value": "2026/10/08"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "86%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_073",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الطاقة",
+    "title": "الطاقة - استمارة",
+    "image_filename": "exp_073.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_115@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_115"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/04/25"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "67%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_074",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Environment",
+    "title": "Environment - Form",
+    "image_filename": "exp_074.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "John Carter"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_116@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_116"
+        },
+        {
+          "label": "Date",
+          "value": "2026/10/18"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "79%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_078",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Business",
+    "title": "Business - Form",
+    "image_filename": "exp_078.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "John Carter"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_120@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_120"
+        },
+        {
+          "label": "Date",
+          "value": "2026/04/07"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "97%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_079",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "البحث العلمي",
+    "title": "البحث العلمي - استمارة",
+    "image_filename": "exp_079.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_121@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_121"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/04/19"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "85%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_088",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Customer Satisfaction",
+    "title": "Customer Satisfaction - Form",
+    "image_filename": "exp_088.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "John Carter"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_130@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_130"
+        },
+        {
+          "label": "Date",
+          "value": "2026/07/09"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "88%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_096",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Sports",
+    "title": "Sports - Form",
+    "image_filename": "exp_096.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Alex Morgan"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_138@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_138"
+        },
+        {
+          "label": "Date",
+          "value": "2026/07/15"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "79%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_097",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الإنتاج الصناعي",
+    "title": "الإنتاج الصناعي - استمارة",
+    "image_filename": "exp_097.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_139@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_139"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/12/20"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "94%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_098",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الاتصالات",
+    "title": "الاتصالات - استمارة",
+    "image_filename": "exp_098.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_140@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_140"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/01/09"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "61%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_099",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "رضا العملاء",
+    "title": "رضا العملاء - استمارة",
+    "image_filename": "exp_099.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "مريم خالد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_141@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_141"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/01/19"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "90%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_102",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Finance",
+    "title": "Finance - Form",
+    "image_filename": "exp_102.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_144@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_144"
+        },
+        {
+          "label": "Date",
+          "value": "2026/01/15"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "65%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_104",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "التكنولوجيا",
+    "title": "التكنولوجيا - استمارة",
+    "image_filename": "exp_104.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_146@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_146"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/03/20"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "81%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_105",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Éducation",
+    "title": "Éducation - Formulaire",
+    "image_filename": "exp_105.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Claire Dubois"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_147@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_147"
+        },
+        {
+          "label": "Date",
+          "value": "2026/11/05"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "85%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_107",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Santé",
+    "title": "Santé - Formulaire",
+    "image_filename": "exp_107.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Jean Martin"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_149@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_149"
+        },
+        {
+          "label": "Date",
+          "value": "2026/02/09"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "84%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_109",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Technologie",
+    "title": "Technologie - Formulaire",
+    "image_filename": "exp_109.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Claire Dubois"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_151@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_151"
+        },
+        {
+          "label": "Date",
+          "value": "2026/07/28"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "73%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_111",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الخدمات العامة",
+    "title": "الخدمات العامة - استمارة",
+    "image_filename": "exp_111.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_153@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_153"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/02/02"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "76%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_112",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Statistiques démographiques",
+    "title": "Statistiques démographiques - Formulaire",
+    "image_filename": "exp_112.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Jean Martin"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_154@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_154"
+        },
+        {
+          "label": "Date",
+          "value": "2026/07/16"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "73%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_115",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الرياضة",
+    "title": "الرياضة - استمارة",
+    "image_filename": "exp_115.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "مريم خالد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_157@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_157"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/08/08"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "70%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_117",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Commerce électronique",
+    "title": "Commerce électronique - Formulaire",
+    "image_filename": "exp_117.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_159@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_159"
+        },
+        {
+          "label": "Date",
+          "value": "2026/03/22"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "88%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_121",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Logistique",
+    "title": "Logistique - Formulaire",
+    "image_filename": "exp_121.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Claire Dubois"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_163@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_163"
+        },
+        {
+          "label": "Date",
+          "value": "2026/10/15"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "97%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_124",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Commerce électronique",
+    "title": "Commerce électronique - Formulaire",
+    "image_filename": "exp_124.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Jean Martin"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_166@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_166"
+        },
+        {
+          "label": "Date",
+          "value": "2026/11/20"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "86%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_125",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Logistique",
+    "title": "Logistique - Formulaire",
+    "image_filename": "exp_125.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Jean Martin"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_167@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_167"
+        },
+        {
+          "label": "Date",
+          "value": "2026/02/11"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "87%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_129",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الزراعة",
+    "title": "الزراعة - استمارة",
+    "image_filename": "exp_129.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "مريم خالد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_171@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_171"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/07/14"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "67%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_131",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Services publics",
+    "title": "Services publics - Formulaire",
+    "image_filename": "exp_131.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_173@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_173"
+        },
+        {
+          "label": "Date",
+          "value": "2026/08/22"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "92%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_132",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Business",
+    "title": "Business - Form",
+    "image_filename": "exp_132.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Alex Morgan"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_174@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_174"
+        },
+        {
+          "label": "Date",
+          "value": "2026/08/01"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "91%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_140",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Services publics",
+    "title": "Services publics - Formulaire",
+    "image_filename": "exp_140.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_182@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_182"
+        },
+        {
+          "label": "Date",
+          "value": "2026/06/08"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "74%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_141",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "رضا العملاء",
+    "title": "رضا العملاء - استمارة",
+    "image_filename": "exp_141.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_183@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_183"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/02/24"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "60%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_143",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الأعمال",
+    "title": "الأعمال - استمارة",
+    "image_filename": "exp_143.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_185@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_185"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/03/05"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "79%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_146",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Satisfaction client",
+    "title": "Satisfaction client - Formulaire",
+    "image_filename": "exp_146.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Claire Dubois"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_188@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_188"
+        },
+        {
+          "label": "Date",
+          "value": "2026/04/09"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "60%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_148",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Éducation",
+    "title": "Éducation - Formulaire",
+    "image_filename": "exp_148.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Jean Martin"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_190@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_190"
+        },
+        {
+          "label": "Date",
+          "value": "2026/03/25"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "81%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_149",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Transportation",
+    "title": "Transportation - Form",
+    "image_filename": "exp_149.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "John Carter"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_191@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_191"
+        },
+        {
+          "label": "Date",
+          "value": "2026/09/28"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "92%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_152",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Éducation",
+    "title": "Éducation - Formulaire",
+    "image_filename": "exp_152.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Claire Dubois"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_194@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_194"
+        },
+        {
+          "label": "Date",
+          "value": "2026/02/19"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "69%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_154",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Energy",
+    "title": "Energy - Form",
+    "image_filename": "exp_154.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "John Carter"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_196@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_196"
+        },
+        {
+          "label": "Date",
+          "value": "2026/09/23"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "61%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_159",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "المالية",
+    "title": "المالية - استمارة",
+    "image_filename": "exp_159.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_201@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_201"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/12/11"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "86%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_160",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "E-commerce",
+    "title": "E-commerce - Form",
+    "image_filename": "exp_160.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_202@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_202"
+        },
+        {
+          "label": "Date",
+          "value": "2026/11/16"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "86%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_164",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Scientific Research",
+    "title": "Scientific Research - Form",
+    "image_filename": "exp_164.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Alex Morgan"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_206@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_206"
+        },
+        {
+          "label": "Date",
+          "value": "2026/02/10"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "74%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_166",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Business",
+    "title": "Business - Form",
+    "image_filename": "exp_166.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_208@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_208"
+        },
+        {
+          "label": "Date",
+          "value": "2026/09/25"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "72%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_168",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Commerce",
+    "title": "Commerce - Formulaire",
+    "image_filename": "exp_168.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_210@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_210"
+        },
+        {
+          "label": "Date",
+          "value": "2026/01/22"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "85%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_175",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Commerce électronique",
+    "title": "Commerce électronique - Formulaire",
+    "image_filename": "exp_175.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_217@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_217"
+        },
+        {
+          "label": "Date",
+          "value": "2026/04/06"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "76%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_176",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "التجارة الإلكترونية",
+    "title": "التجارة الإلكترونية - استمارة",
+    "image_filename": "exp_176.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_218@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_218"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/03/04"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "98%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_180",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الإنتاج الصناعي",
+    "title": "الإنتاج الصناعي - استمارة",
+    "image_filename": "exp_180.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_222@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_222"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/04/10"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "79%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_185",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Agriculture",
+    "title": "Agriculture - Formulaire",
+    "image_filename": "exp_185.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_227@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_227"
+        },
+        {
+          "label": "Date",
+          "value": "2026/11/12"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "65%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_189",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "المالية",
+    "title": "المالية - استمارة",
+    "image_filename": "exp_189.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_231@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_231"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/03/27"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "84%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_191",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Scientific Research",
+    "title": "Scientific Research - Form",
+    "image_filename": "exp_191.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "John Carter"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_233@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_233"
+        },
+        {
+          "label": "Date",
+          "value": "2026/11/06"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "93%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_193",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Telecommunications",
+    "title": "Telecommunications - Form",
+    "image_filename": "exp_193.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_235@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_235"
+        },
+        {
+          "label": "Date",
+          "value": "2026/12/17"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "62%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_196",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "التعليم",
+    "title": "التعليم - استمارة",
+    "image_filename": "exp_196.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_238@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_238"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/02/14"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "64%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_200",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Énergie",
+    "title": "Énergie - Formulaire",
+    "image_filename": "exp_200.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_242@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_242"
+        },
+        {
+          "label": "Date",
+          "value": "2026/01/16"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "93%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_211",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Finance",
+    "title": "Finance - Formulaire",
+    "image_filename": "exp_211.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Claire Dubois"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_253@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_253"
+        },
+        {
+          "label": "Date",
+          "value": "2026/09/13"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "86%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_212",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Environment",
+    "title": "Environment - Form",
+    "image_filename": "exp_212.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_254@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_254"
+        },
+        {
+          "label": "Date",
+          "value": "2026/09/09"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "86%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_215",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Tourism",
+    "title": "Tourism - Form",
+    "image_filename": "exp_215.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_257@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_257"
+        },
+        {
+          "label": "Date",
+          "value": "2026/07/04"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "77%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_217",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الرياضة",
+    "title": "الرياضة - استمارة",
+    "image_filename": "exp_217.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_259@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_259"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/09/03"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "87%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_220",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "E-commerce",
+    "title": "E-commerce - Form",
+    "image_filename": "exp_220.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Sarah Miller"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_262@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_262"
+        },
+        {
+          "label": "Date",
+          "value": "2026/09/14"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "89%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_226",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Customer Satisfaction",
+    "title": "Customer Satisfaction - Form",
+    "image_filename": "exp_226.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "John Carter"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_268@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_268"
+        },
+        {
+          "label": "Date",
+          "value": "2026/09/11"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "62%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_227",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Technology",
+    "title": "Technology - Form",
+    "image_filename": "exp_227.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Alex Morgan"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_269@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_269"
+        },
+        {
+          "label": "Date",
+          "value": "2026/01/03"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "99%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_230",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الرياضة",
+    "title": "الرياضة - استمارة",
+    "image_filename": "exp_230.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_272@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_272"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/06/03"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "91%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_240",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الخدمات اللوجستية",
+    "title": "الخدمات اللوجستية - استمارة",
+    "image_filename": "exp_240.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "مريم خالد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_282@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_282"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/01/22"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "90%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_244",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Énergie",
+    "title": "Énergie - Formulaire",
+    "image_filename": "exp_244.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_286@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_286"
+        },
+        {
+          "label": "Date",
+          "value": "2026/02/11"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "64%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_251",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الطقس",
+    "title": "الطقس - استمارة",
+    "image_filename": "exp_251.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "سارة علي"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_293@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_293"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/08/04"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "74%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_252",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Population Statistics",
+    "title": "Population Statistics - Form",
+    "image_filename": "exp_252.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Alex Morgan"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_294@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_294"
+        },
+        {
+          "label": "Date",
+          "value": "2026/01/16"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "72%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_255",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Production industrielle",
+    "title": "Production industrielle - Formulaire",
+    "image_filename": "exp_255.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Claire Dubois"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_297@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_297"
+        },
+        {
+          "label": "Date",
+          "value": "2026/06/24"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "85%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_257",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Tourisme",
+    "title": "Tourisme - Formulaire",
+    "image_filename": "exp_257.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Sophie Bernard"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_299@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_299"
+        },
+        {
+          "label": "Date",
+          "value": "2026/10/24"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "72%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_261",
+    "image_type": "forms",
+    "language": "en",
+    "topic": "Telecommunications",
+    "title": "Telecommunications - Form",
+    "image_filename": "exp_261.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "User Name",
+          "value": "Alex Morgan"
+        },
+        {
+          "label": "Email Address",
+          "value": "user_303@example.com"
+        },
+        {
+          "label": "Identifier",
+          "value": "ID_303"
+        },
+        {
+          "label": "Date",
+          "value": "2026/04/24"
+        },
+        {
+          "label": "Status",
+          "value": "Approved"
+        },
+        {
+          "label": "Completion Rate",
+          "value": "72%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_263",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الخدمات العامة",
+    "title": "الخدمات العامة - استمارة",
+    "image_filename": "exp_263.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_305@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_305"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/10/19"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "85%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_266",
+    "image_type": "forms",
+    "language": "fr",
+    "topic": "Éducation",
+    "title": "Éducation - Formulaire",
+    "image_filename": "exp_266.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "Nom",
+          "value": "Jean Martin"
+        },
+        {
+          "label": "Adresse e-mail",
+          "value": "user_308@example.com"
+        },
+        {
+          "label": "Identifiant",
+          "value": "ID_308"
+        },
+        {
+          "label": "Date",
+          "value": "2026/03/13"
+        },
+        {
+          "label": "Statut",
+          "value": "Approuvé"
+        },
+        {
+          "label": "Taux d'achèvement",
+          "value": "82%"
+        }
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_272",
+    "image_type": "forms",
+    "language": "ar",
+    "topic": "الإنتاج الصناعي",
+    "title": "الإنتاج الصناعي - استمارة",
+    "image_filename": "exp_272.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "fields": [
+        {
+          "label": "اسم المستخدم",
+          "value": "أحمد محمد"
+        },
+        {
+          "label": "البريد الإلكتروني",
+          "value": "user_314@example.com"
+        },
+        {
+          "label": "المعرّف",
+          "value": "ID_314"
+        },
+        {
+          "label": "التاريخ",
+          "value": "2026/08/04"
+        },
+        {
+          "label": "الحالة",
+          "value": "تمت الموافقة"
+        },
+        {
+          "label": "نسبة الإنجاز",
+          "value": "71%"
+        }
+      ]
+    }
+  }
+]

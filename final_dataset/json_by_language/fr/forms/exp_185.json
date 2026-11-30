@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_185",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Agriculture",
+  "title": "Agriculture - Formulaire",
+  "image_filename": "exp_185.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Sophie Bernard"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_227@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_227"
+      },
+      {
+        "label": "Date",
+        "value": "2026/11/12"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "65%"
+      }
+    ]
+  }
+}

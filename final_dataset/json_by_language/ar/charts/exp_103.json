@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_103",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "الطقس",
+  "title": "الطقس - تحليل بياني",
+  "image_filename": "exp_103.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      74,
+      86,
+      20,
+      76,
+      23
+    ]
+  }
+}

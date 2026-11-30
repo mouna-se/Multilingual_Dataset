@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_145",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Population Statistics",
+  "title": "Population Statistics - Statistics",
+  "image_filename": "exp_145.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        379,
+        "82%"
+      ],
+      [
+        "Health",
+        862,
+        "96%"
+      ],
+      [
+        "Energy",
+        506,
+        "46%"
+      ],
+      [
+        "Transport",
+        843,
+        "97%"
+      ],
+      [
+        "Agriculture",
+        627,
+        "82%"
+      ],
+      [
+        "Technology",
+        177,
+        "80%"
+      ]
+    ]
+  }
+}

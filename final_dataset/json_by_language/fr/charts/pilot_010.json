@@ -1,0 +1,27 @@
+{
+  "sample_id": "pilot_010",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Météo",
+  "title": "Évolution des températures",
+  "image_filename": "pilot_010.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      93,
+      24,
+      74,
+      81,
+      93
+    ]
+  }
+}

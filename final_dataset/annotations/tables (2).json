@@ -1,0 +1,4951 @@
+[
+  {
+    "sample_id": "pilot_002",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Santé",
+    "title": "Statistiques agricoles",
+    "image_filename": "pilot_002.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          903,
+          "98%"
+        ],
+        [
+          "Santé",
+          889,
+          "55%"
+        ],
+        [
+          "Énergie",
+          77,
+          "92%"
+        ],
+        [
+          "Transport",
+          113,
+          "96%"
+        ],
+        [
+          "Agriculture",
+          106,
+          "87%"
+        ],
+        [
+          "Technologie",
+          389,
+          "99%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_004",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Finance",
+    "title": "Energy Consumption Data",
+    "image_filename": "pilot_004.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          261,
+          "54%"
+        ],
+        [
+          "Health",
+          330,
+          "50%"
+        ],
+        [
+          "Energy",
+          125,
+          "49%"
+        ],
+        [
+          "Transport",
+          758,
+          "46%"
+        ],
+        [
+          "Agriculture",
+          425,
+          "70%"
+        ],
+        [
+          "Technology",
+          510,
+          "80%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_009",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الطاقة",
+    "title": "إحصائيات الإنتاج الزراعي",
+    "image_filename": "pilot_009.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          494,
+          "88%"
+        ],
+        [
+          "الصحة",
+          647,
+          "45%"
+        ],
+        [
+          "الطاقة",
+          402,
+          "66%"
+        ],
+        [
+          "النقل",
+          293,
+          "77%"
+        ],
+        [
+          "الزراعة",
+          161,
+          "74%"
+        ],
+        [
+          "التكنولوجيا",
+          210,
+          "83%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_013",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Sports",
+    "title": "Transportation Statistics",
+    "image_filename": "pilot_013.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          285,
+          "56%"
+        ],
+        [
+          "Health",
+          317,
+          "86%"
+        ],
+        [
+          "Energy",
+          721,
+          "59%"
+        ],
+        [
+          "Transport",
+          720,
+          "87%"
+        ],
+        [
+          "Agriculture",
+          841,
+          "54%"
+        ],
+        [
+          "Technology",
+          889,
+          "59%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_015",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Recherche scientifique",
+    "title": "Rapport de performance des étudiants",
+    "image_filename": "pilot_015.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          233,
+          "60%"
+        ],
+        [
+          "Santé",
+          31,
+          "46%"
+        ],
+        [
+          "Énergie",
+          553,
+          "48%"
+        ],
+        [
+          "Transport",
+          773,
+          "96%"
+        ],
+        [
+          "Agriculture",
+          57,
+          "88%"
+        ],
+        [
+          "Technologie",
+          181,
+          "54%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_019",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الخدمات اللوجستية",
+    "title": "تقرير جودة الخدمات",
+    "image_filename": "pilot_019.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          713,
+          "77%"
+        ],
+        [
+          "الصحة",
+          64,
+          "57%"
+        ],
+        [
+          "الطاقة",
+          823,
+          "70%"
+        ],
+        [
+          "النقل",
+          936,
+          "67%"
+        ],
+        [
+          "الزراعة",
+          552,
+          "78%"
+        ],
+        [
+          "التكنولوجيا",
+          143,
+          "63%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "pilot_020",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "رضا العملاء",
+    "title": "إحصائيات النقل",
+    "image_filename": "pilot_020.png",
+    "source": "synthetic",
+    "split": "pilot",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          947,
+          "54%"
+        ],
+        [
+          "الصحة",
+          760,
+          "61%"
+        ],
+        [
+          "الطاقة",
+          722,
+          "88%"
+        ],
+        [
+          "النقل",
+          825,
+          "85%"
+        ],
+        [
+          "الزراعة",
+          804,
+          "99%"
+        ],
+        [
+          "التكنولوجيا",
+          921,
+          "51%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_002",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الخدمات اللوجستية",
+    "title": "الخدمات اللوجستية - إحصائيات",
+    "image_filename": "exp_002.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          438,
+          "56%"
+        ],
+        [
+          "الصحة",
+          552,
+          "69%"
+        ],
+        [
+          "الطاقة",
+          574,
+          "59%"
+        ],
+        [
+          "النقل",
+          738,
+          "63%"
+        ],
+        [
+          "الزراعة",
+          902,
+          "46%"
+        ],
+        [
+          "التكنولوجيا",
+          139,
+          "59%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_007",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Finance",
+    "title": "Finance - Statistiques",
+    "image_filename": "exp_007.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          88,
+          "80%"
+        ],
+        [
+          "Santé",
+          372,
+          "77%"
+        ],
+        [
+          "Énergie",
+          443,
+          "96%"
+        ],
+        [
+          "Transport",
+          133,
+          "48%"
+        ],
+        [
+          "Agriculture",
+          351,
+          "88%"
+        ],
+        [
+          "Technologie",
+          790,
+          "47%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_008",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "النقل",
+    "title": "النقل - إحصائيات",
+    "image_filename": "exp_008.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          529,
+          "60%"
+        ],
+        [
+          "الصحة",
+          896,
+          "89%"
+        ],
+        [
+          "الطاقة",
+          292,
+          "75%"
+        ],
+        [
+          "النقل",
+          392,
+          "94%"
+        ],
+        [
+          "الزراعة",
+          672,
+          "66%"
+        ],
+        [
+          "التكنولوجيا",
+          932,
+          "50%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_009",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "التجارة الإلكترونية",
+    "title": "التجارة الإلكترونية - إحصائيات",
+    "image_filename": "exp_009.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          269,
+          "97%"
+        ],
+        [
+          "الصحة",
+          878,
+          "59%"
+        ],
+        [
+          "الطاقة",
+          534,
+          "98%"
+        ],
+        [
+          "النقل",
+          585,
+          "80%"
+        ],
+        [
+          "الزراعة",
+          185,
+          "61%"
+        ],
+        [
+          "التكنولوجيا",
+          271,
+          "70%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_010",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Weather",
+    "title": "Weather - Statistics",
+    "image_filename": "exp_010.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          294,
+          "99%"
+        ],
+        [
+          "Health",
+          75,
+          "68%"
+        ],
+        [
+          "Energy",
+          921,
+          "71%"
+        ],
+        [
+          "Transport",
+          763,
+          "47%"
+        ],
+        [
+          "Agriculture",
+          544,
+          "53%"
+        ],
+        [
+          "Technology",
+          515,
+          "55%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_015",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Énergie",
+    "title": "Énergie - Statistiques",
+    "image_filename": "exp_015.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          63,
+          "77%"
+        ],
+        [
+          "Santé",
+          396,
+          "65%"
+        ],
+        [
+          "Énergie",
+          623,
+          "75%"
+        ],
+        [
+          "Transport",
+          639,
+          "63%"
+        ],
+        [
+          "Agriculture",
+          39,
+          "72%"
+        ],
+        [
+          "Technologie",
+          250,
+          "85%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_023",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Telecommunications",
+    "title": "Telecommunications - Statistics",
+    "image_filename": "exp_023.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          444,
+          "73%"
+        ],
+        [
+          "Health",
+          315,
+          "74%"
+        ],
+        [
+          "Energy",
+          314,
+          "78%"
+        ],
+        [
+          "Transport",
+          546,
+          "73%"
+        ],
+        [
+          "Agriculture",
+          884,
+          "80%"
+        ],
+        [
+          "Technology",
+          245,
+          "66%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_024",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Telecommunications",
+    "title": "Telecommunications - Statistics",
+    "image_filename": "exp_024.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          92,
+          "63%"
+        ],
+        [
+          "Health",
+          339,
+          "61%"
+        ],
+        [
+          "Energy",
+          465,
+          "95%"
+        ],
+        [
+          "Transport",
+          272,
+          "80%"
+        ],
+        [
+          "Agriculture",
+          825,
+          "51%"
+        ],
+        [
+          "Technology",
+          476,
+          "92%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_025",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Éducation",
+    "title": "Éducation - Statistiques",
+    "image_filename": "exp_025.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          96,
+          "62%"
+        ],
+        [
+          "Santé",
+          138,
+          "83%"
+        ],
+        [
+          "Énergie",
+          804,
+          "72%"
+        ],
+        [
+          "Transport",
+          438,
+          "76%"
+        ],
+        [
+          "Agriculture",
+          498,
+          "84%"
+        ],
+        [
+          "Technologie",
+          445,
+          "62%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_030",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Tourisme",
+    "title": "Tourisme - Statistiques",
+    "image_filename": "exp_030.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          95,
+          "89%"
+        ],
+        [
+          "Santé",
+          820,
+          "79%"
+        ],
+        [
+          "Énergie",
+          628,
+          "84%"
+        ],
+        [
+          "Transport",
+          776,
+          "68%"
+        ],
+        [
+          "Agriculture",
+          210,
+          "64%"
+        ],
+        [
+          "Technologie",
+          372,
+          "92%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_040",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Environment",
+    "title": "Environment - Statistics",
+    "image_filename": "exp_040.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          168,
+          "96%"
+        ],
+        [
+          "Health",
+          807,
+          "56%"
+        ],
+        [
+          "Energy",
+          521,
+          "95%"
+        ],
+        [
+          "Transport",
+          537,
+          "55%"
+        ],
+        [
+          "Agriculture",
+          319,
+          "88%"
+        ],
+        [
+          "Technology",
+          864,
+          "61%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_042",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Agriculture",
+    "title": "Agriculture - Statistiques",
+    "image_filename": "exp_042.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          769,
+          "78%"
+        ],
+        [
+          "Santé",
+          310,
+          "87%"
+        ],
+        [
+          "Énergie",
+          813,
+          "65%"
+        ],
+        [
+          "Transport",
+          58,
+          "98%"
+        ],
+        [
+          "Agriculture",
+          520,
+          "57%"
+        ],
+        [
+          "Technologie",
+          24,
+          "74%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_043",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Telecommunications",
+    "title": "Telecommunications - Statistics",
+    "image_filename": "exp_043.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          224,
+          "57%"
+        ],
+        [
+          "Health",
+          738,
+          "59%"
+        ],
+        [
+          "Energy",
+          649,
+          "74%"
+        ],
+        [
+          "Transport",
+          859,
+          "94%"
+        ],
+        [
+          "Agriculture",
+          129,
+          "94%"
+        ],
+        [
+          "Technology",
+          348,
+          "99%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_045",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Transport",
+    "title": "Transport - Statistiques",
+    "image_filename": "exp_045.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          169,
+          "79%"
+        ],
+        [
+          "Santé",
+          775,
+          "51%"
+        ],
+        [
+          "Énergie",
+          213,
+          "62%"
+        ],
+        [
+          "Transport",
+          916,
+          "93%"
+        ],
+        [
+          "Agriculture",
+          879,
+          "66%"
+        ],
+        [
+          "Technologie",
+          852,
+          "86%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_046",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Logistics",
+    "title": "Logistics - Statistics",
+    "image_filename": "exp_046.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          427,
+          "45%"
+        ],
+        [
+          "Health",
+          214,
+          "78%"
+        ],
+        [
+          "Energy",
+          360,
+          "94%"
+        ],
+        [
+          "Transport",
+          944,
+          "89%"
+        ],
+        [
+          "Agriculture",
+          209,
+          "45%"
+        ],
+        [
+          "Technology",
+          660,
+          "99%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_054",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Customer Satisfaction",
+    "title": "Customer Satisfaction - Statistics",
+    "image_filename": "exp_054.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          399,
+          "51%"
+        ],
+        [
+          "Health",
+          342,
+          "97%"
+        ],
+        [
+          "Energy",
+          949,
+          "66%"
+        ],
+        [
+          "Transport",
+          709,
+          "93%"
+        ],
+        [
+          "Agriculture",
+          425,
+          "47%"
+        ],
+        [
+          "Technology",
+          230,
+          "89%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_055",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الطقس",
+    "title": "الطقس - إحصائيات",
+    "image_filename": "exp_055.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          219,
+          "95%"
+        ],
+        [
+          "الصحة",
+          459,
+          "48%"
+        ],
+        [
+          "الطاقة",
+          845,
+          "81%"
+        ],
+        [
+          "النقل",
+          400,
+          "46%"
+        ],
+        [
+          "الزراعة",
+          882,
+          "80%"
+        ],
+        [
+          "التكنولوجيا",
+          856,
+          "94%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_061",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Telecommunications",
+    "title": "Telecommunications - Statistics",
+    "image_filename": "exp_061.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          751,
+          "58%"
+        ],
+        [
+          "Health",
+          487,
+          "89%"
+        ],
+        [
+          "Energy",
+          756,
+          "49%"
+        ],
+        [
+          "Transport",
+          733,
+          "83%"
+        ],
+        [
+          "Agriculture",
+          772,
+          "92%"
+        ],
+        [
+          "Technology",
+          857,
+          "52%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_062",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "التجارة الإلكترونية",
+    "title": "التجارة الإلكترونية - إحصائيات",
+    "image_filename": "exp_062.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          40,
+          "70%"
+        ],
+        [
+          "الصحة",
+          912,
+          "66%"
+        ],
+        [
+          "الطاقة",
+          222,
+          "45%"
+        ],
+        [
+          "النقل",
+          769,
+          "90%"
+        ],
+        [
+          "الزراعة",
+          809,
+          "53%"
+        ],
+        [
+          "التكنولوجيا",
+          253,
+          "96%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_063",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Météo",
+    "title": "Météo - Statistiques",
+    "image_filename": "exp_063.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          919,
+          "45%"
+        ],
+        [
+          "Santé",
+          625,
+          "64%"
+        ],
+        [
+          "Énergie",
+          377,
+          "78%"
+        ],
+        [
+          "Transport",
+          614,
+          "94%"
+        ],
+        [
+          "Agriculture",
+          829,
+          "81%"
+        ],
+        [
+          "Technologie",
+          131,
+          "66%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_064",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Agriculture",
+    "title": "Agriculture - Statistiques",
+    "image_filename": "exp_064.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          747,
+          "97%"
+        ],
+        [
+          "Santé",
+          942,
+          "75%"
+        ],
+        [
+          "Énergie",
+          510,
+          "48%"
+        ],
+        [
+          "Transport",
+          37,
+          "96%"
+        ],
+        [
+          "Agriculture",
+          588,
+          "61%"
+        ],
+        [
+          "Technologie",
+          559,
+          "96%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_069",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Services publics",
+    "title": "Services publics - Statistiques",
+    "image_filename": "exp_069.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          867,
+          "71%"
+        ],
+        [
+          "Santé",
+          237,
+          "84%"
+        ],
+        [
+          "Énergie",
+          343,
+          "96%"
+        ],
+        [
+          "Transport",
+          525,
+          "55%"
+        ],
+        [
+          "Agriculture",
+          218,
+          "85%"
+        ],
+        [
+          "Technologie",
+          427,
+          "57%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_072",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Environment",
+    "title": "Environment - Statistics",
+    "image_filename": "exp_072.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          266,
+          "85%"
+        ],
+        [
+          "Health",
+          596,
+          "84%"
+        ],
+        [
+          "Energy",
+          120,
+          "48%"
+        ],
+        [
+          "Transport",
+          364,
+          "54%"
+        ],
+        [
+          "Agriculture",
+          701,
+          "78%"
+        ],
+        [
+          "Technology",
+          269,
+          "78%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_076",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الرياضة",
+    "title": "الرياضة - إحصائيات",
+    "image_filename": "exp_076.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          748,
+          "68%"
+        ],
+        [
+          "الصحة",
+          667,
+          "63%"
+        ],
+        [
+          "الطاقة",
+          206,
+          "94%"
+        ],
+        [
+          "النقل",
+          339,
+          "46%"
+        ],
+        [
+          "الزراعة",
+          121,
+          "64%"
+        ],
+        [
+          "التكنولوجيا",
+          739,
+          "66%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_080",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "المالية",
+    "title": "المالية - إحصائيات",
+    "image_filename": "exp_080.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          542,
+          "91%"
+        ],
+        [
+          "الصحة",
+          238,
+          "68%"
+        ],
+        [
+          "الطاقة",
+          631,
+          "93%"
+        ],
+        [
+          "النقل",
+          912,
+          "59%"
+        ],
+        [
+          "الزراعة",
+          329,
+          "74%"
+        ],
+        [
+          "التكنولوجيا",
+          92,
+          "98%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_081",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Santé",
+    "title": "Santé - Statistiques",
+    "image_filename": "exp_081.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          73,
+          "51%"
+        ],
+        [
+          "Santé",
+          294,
+          "98%"
+        ],
+        [
+          "Énergie",
+          109,
+          "47%"
+        ],
+        [
+          "Transport",
+          807,
+          "69%"
+        ],
+        [
+          "Agriculture",
+          437,
+          "79%"
+        ],
+        [
+          "Technologie",
+          292,
+          "80%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_082",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Technology",
+    "title": "Technology - Statistics",
+    "image_filename": "exp_082.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          304,
+          "62%"
+        ],
+        [
+          "Health",
+          581,
+          "95%"
+        ],
+        [
+          "Energy",
+          25,
+          "68%"
+        ],
+        [
+          "Transport",
+          201,
+          "47%"
+        ],
+        [
+          "Agriculture",
+          80,
+          "65%"
+        ],
+        [
+          "Technology",
+          446,
+          "55%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_089",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الإنتاج الصناعي",
+    "title": "الإنتاج الصناعي - إحصائيات",
+    "image_filename": "exp_089.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          343,
+          "63%"
+        ],
+        [
+          "الصحة",
+          401,
+          "46%"
+        ],
+        [
+          "الطاقة",
+          808,
+          "69%"
+        ],
+        [
+          "النقل",
+          540,
+          "94%"
+        ],
+        [
+          "الزراعة",
+          109,
+          "52%"
+        ],
+        [
+          "التكنولوجيا",
+          422,
+          "67%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_090",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Services publics",
+    "title": "Services publics - Statistiques",
+    "image_filename": "exp_090.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          442,
+          "47%"
+        ],
+        [
+          "Santé",
+          179,
+          "64%"
+        ],
+        [
+          "Énergie",
+          437,
+          "52%"
+        ],
+        [
+          "Transport",
+          83,
+          "99%"
+        ],
+        [
+          "Agriculture",
+          939,
+          "94%"
+        ],
+        [
+          "Technologie",
+          195,
+          "95%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_092",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "المالية",
+    "title": "المالية - إحصائيات",
+    "image_filename": "exp_092.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          515,
+          "92%"
+        ],
+        [
+          "الصحة",
+          555,
+          "85%"
+        ],
+        [
+          "الطاقة",
+          223,
+          "98%"
+        ],
+        [
+          "النقل",
+          763,
+          "53%"
+        ],
+        [
+          "الزراعة",
+          590,
+          "46%"
+        ],
+        [
+          "التكنولوجيا",
+          758,
+          "86%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_093",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الطاقة",
+    "title": "الطاقة - إحصائيات",
+    "image_filename": "exp_093.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          705,
+          "76%"
+        ],
+        [
+          "الصحة",
+          402,
+          "63%"
+        ],
+        [
+          "الطاقة",
+          660,
+          "97%"
+        ],
+        [
+          "النقل",
+          678,
+          "90%"
+        ],
+        [
+          "الزراعة",
+          616,
+          "52%"
+        ],
+        [
+          "التكنولوجيا",
+          302,
+          "73%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_095",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Tourism",
+    "title": "Tourism - Statistics",
+    "image_filename": "exp_095.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          94,
+          "76%"
+        ],
+        [
+          "Health",
+          205,
+          "67%"
+        ],
+        [
+          "Energy",
+          439,
+          "45%"
+        ],
+        [
+          "Transport",
+          353,
+          "97%"
+        ],
+        [
+          "Agriculture",
+          217,
+          "70%"
+        ],
+        [
+          "Technology",
+          256,
+          "77%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_100",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Technologie",
+    "title": "Technologie - Statistiques",
+    "image_filename": "exp_100.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          616,
+          "76%"
+        ],
+        [
+          "Santé",
+          729,
+          "63%"
+        ],
+        [
+          "Énergie",
+          716,
+          "67%"
+        ],
+        [
+          "Transport",
+          675,
+          "67%"
+        ],
+        [
+          "Agriculture",
+          518,
+          "98%"
+        ],
+        [
+          "Technologie",
+          189,
+          "95%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_108",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الخدمات العامة",
+    "title": "الخدمات العامة - إحصائيات",
+    "image_filename": "exp_108.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          863,
+          "64%"
+        ],
+        [
+          "الصحة",
+          354,
+          "96%"
+        ],
+        [
+          "الطاقة",
+          936,
+          "75%"
+        ],
+        [
+          "النقل",
+          428,
+          "54%"
+        ],
+        [
+          "الزراعة",
+          212,
+          "55%"
+        ],
+        [
+          "التكنولوجيا",
+          252,
+          "71%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_110",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Production industrielle",
+    "title": "Production industrielle - Statistiques",
+    "image_filename": "exp_110.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          794,
+          "96%"
+        ],
+        [
+          "Santé",
+          420,
+          "50%"
+        ],
+        [
+          "Énergie",
+          662,
+          "84%"
+        ],
+        [
+          "Transport",
+          169,
+          "46%"
+        ],
+        [
+          "Agriculture",
+          411,
+          "52%"
+        ],
+        [
+          "Technologie",
+          224,
+          "85%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_114",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Logistics",
+    "title": "Logistics - Statistics",
+    "image_filename": "exp_114.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          519,
+          "67%"
+        ],
+        [
+          "Health",
+          447,
+          "54%"
+        ],
+        [
+          "Energy",
+          930,
+          "59%"
+        ],
+        [
+          "Transport",
+          778,
+          "55%"
+        ],
+        [
+          "Agriculture",
+          273,
+          "53%"
+        ],
+        [
+          "Technology",
+          805,
+          "92%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_120",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "السياحة",
+    "title": "السياحة - إحصائيات",
+    "image_filename": "exp_120.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          74,
+          "57%"
+        ],
+        [
+          "الصحة",
+          726,
+          "71%"
+        ],
+        [
+          "الطاقة",
+          944,
+          "76%"
+        ],
+        [
+          "النقل",
+          662,
+          "94%"
+        ],
+        [
+          "الزراعة",
+          229,
+          "84%"
+        ],
+        [
+          "التكنولوجيا",
+          532,
+          "63%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_123",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Business",
+    "title": "Business - Statistics",
+    "image_filename": "exp_123.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          37,
+          "76%"
+        ],
+        [
+          "Health",
+          83,
+          "59%"
+        ],
+        [
+          "Energy",
+          754,
+          "56%"
+        ],
+        [
+          "Transport",
+          932,
+          "72%"
+        ],
+        [
+          "Agriculture",
+          460,
+          "88%"
+        ],
+        [
+          "Technology",
+          95,
+          "65%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_128",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الخدمات العامة",
+    "title": "الخدمات العامة - إحصائيات",
+    "image_filename": "exp_128.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          826,
+          "50%"
+        ],
+        [
+          "الصحة",
+          373,
+          "60%"
+        ],
+        [
+          "الطاقة",
+          856,
+          "65%"
+        ],
+        [
+          "النقل",
+          620,
+          "61%"
+        ],
+        [
+          "الزراعة",
+          347,
+          "82%"
+        ],
+        [
+          "التكنولوجيا",
+          342,
+          "52%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_134",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Commerce",
+    "title": "Commerce - Statistiques",
+    "image_filename": "exp_134.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          50,
+          "98%"
+        ],
+        [
+          "Santé",
+          76,
+          "69%"
+        ],
+        [
+          "Énergie",
+          805,
+          "85%"
+        ],
+        [
+          "Transport",
+          248,
+          "65%"
+        ],
+        [
+          "Agriculture",
+          816,
+          "85%"
+        ],
+        [
+          "Technologie",
+          133,
+          "86%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_136",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "التعليم",
+    "title": "التعليم - إحصائيات",
+    "image_filename": "exp_136.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          135,
+          "93%"
+        ],
+        [
+          "الصحة",
+          590,
+          "66%"
+        ],
+        [
+          "الطاقة",
+          934,
+          "91%"
+        ],
+        [
+          "النقل",
+          499,
+          "75%"
+        ],
+        [
+          "الزراعة",
+          680,
+          "63%"
+        ],
+        [
+          "التكنولوجيا",
+          267,
+          "56%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_137",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الأعمال",
+    "title": "الأعمال - إحصائيات",
+    "image_filename": "exp_137.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          943,
+          "48%"
+        ],
+        [
+          "الصحة",
+          897,
+          "78%"
+        ],
+        [
+          "الطاقة",
+          222,
+          "64%"
+        ],
+        [
+          "النقل",
+          147,
+          "73%"
+        ],
+        [
+          "الزراعة",
+          864,
+          "48%"
+        ],
+        [
+          "التكنولوجيا",
+          86,
+          "82%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_138",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Santé",
+    "title": "Santé - Statistiques",
+    "image_filename": "exp_138.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          167,
+          "52%"
+        ],
+        [
+          "Santé",
+          101,
+          "82%"
+        ],
+        [
+          "Énergie",
+          710,
+          "77%"
+        ],
+        [
+          "Transport",
+          31,
+          "73%"
+        ],
+        [
+          "Agriculture",
+          653,
+          "60%"
+        ],
+        [
+          "Technologie",
+          291,
+          "83%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_145",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Population Statistics",
+    "title": "Population Statistics - Statistics",
+    "image_filename": "exp_145.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          379,
+          "82%"
+        ],
+        [
+          "Health",
+          862,
+          "96%"
+        ],
+        [
+          "Energy",
+          506,
+          "46%"
+        ],
+        [
+          "Transport",
+          843,
+          "97%"
+        ],
+        [
+          "Agriculture",
+          627,
+          "82%"
+        ],
+        [
+          "Technology",
+          177,
+          "80%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_147",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "التعليم",
+    "title": "التعليم - إحصائيات",
+    "image_filename": "exp_147.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          515,
+          "80%"
+        ],
+        [
+          "الصحة",
+          859,
+          "52%"
+        ],
+        [
+          "الطاقة",
+          781,
+          "70%"
+        ],
+        [
+          "النقل",
+          301,
+          "92%"
+        ],
+        [
+          "الزراعة",
+          166,
+          "45%"
+        ],
+        [
+          "التكنولوجيا",
+          609,
+          "78%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_162",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Environnement",
+    "title": "Environnement - Statistiques",
+    "image_filename": "exp_162.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          426,
+          "71%"
+        ],
+        [
+          "Santé",
+          900,
+          "75%"
+        ],
+        [
+          "Énergie",
+          107,
+          "66%"
+        ],
+        [
+          "Transport",
+          617,
+          "51%"
+        ],
+        [
+          "Agriculture",
+          234,
+          "89%"
+        ],
+        [
+          "Technologie",
+          155,
+          "81%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_163",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Business",
+    "title": "Business - Statistics",
+    "image_filename": "exp_163.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          464,
+          "76%"
+        ],
+        [
+          "Health",
+          513,
+          "74%"
+        ],
+        [
+          "Energy",
+          761,
+          "98%"
+        ],
+        [
+          "Transport",
+          120,
+          "90%"
+        ],
+        [
+          "Agriculture",
+          569,
+          "59%"
+        ],
+        [
+          "Technology",
+          886,
+          "93%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_165",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Healthcare",
+    "title": "Healthcare - Statistics",
+    "image_filename": "exp_165.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          538,
+          "92%"
+        ],
+        [
+          "Health",
+          694,
+          "55%"
+        ],
+        [
+          "Energy",
+          705,
+          "46%"
+        ],
+        [
+          "Transport",
+          641,
+          "88%"
+        ],
+        [
+          "Agriculture",
+          893,
+          "67%"
+        ],
+        [
+          "Technology",
+          247,
+          "54%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_174",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Industrial Production",
+    "title": "Industrial Production - Statistics",
+    "image_filename": "exp_174.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          899,
+          "75%"
+        ],
+        [
+          "Health",
+          232,
+          "46%"
+        ],
+        [
+          "Energy",
+          677,
+          "69%"
+        ],
+        [
+          "Transport",
+          208,
+          "51%"
+        ],
+        [
+          "Agriculture",
+          745,
+          "81%"
+        ],
+        [
+          "Technology",
+          512,
+          "46%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_178",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Météo",
+    "title": "Météo - Statistiques",
+    "image_filename": "exp_178.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          785,
+          "62%"
+        ],
+        [
+          "Santé",
+          802,
+          "91%"
+        ],
+        [
+          "Énergie",
+          258,
+          "70%"
+        ],
+        [
+          "Transport",
+          757,
+          "71%"
+        ],
+        [
+          "Agriculture",
+          275,
+          "76%"
+        ],
+        [
+          "Technologie",
+          485,
+          "58%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_179",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الطاقة",
+    "title": "الطاقة - إحصائيات",
+    "image_filename": "exp_179.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          271,
+          "97%"
+        ],
+        [
+          "الصحة",
+          455,
+          "94%"
+        ],
+        [
+          "الطاقة",
+          115,
+          "59%"
+        ],
+        [
+          "النقل",
+          523,
+          "99%"
+        ],
+        [
+          "الزراعة",
+          307,
+          "93%"
+        ],
+        [
+          "التكنولوجيا",
+          591,
+          "67%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_181",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "النقل",
+    "title": "النقل - إحصائيات",
+    "image_filename": "exp_181.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          360,
+          "79%"
+        ],
+        [
+          "الصحة",
+          386,
+          "85%"
+        ],
+        [
+          "الطاقة",
+          470,
+          "77%"
+        ],
+        [
+          "النقل",
+          213,
+          "94%"
+        ],
+        [
+          "الزراعة",
+          421,
+          "88%"
+        ],
+        [
+          "التكنولوجيا",
+          890,
+          "52%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_182",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Agriculture",
+    "title": "Agriculture - Statistiques",
+    "image_filename": "exp_182.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          85,
+          "59%"
+        ],
+        [
+          "Santé",
+          884,
+          "51%"
+        ],
+        [
+          "Énergie",
+          214,
+          "72%"
+        ],
+        [
+          "Transport",
+          495,
+          "87%"
+        ],
+        [
+          "Agriculture",
+          98,
+          "78%"
+        ],
+        [
+          "Technologie",
+          568,
+          "53%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_184",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Public Services",
+    "title": "Public Services - Statistics",
+    "image_filename": "exp_184.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          515,
+          "83%"
+        ],
+        [
+          "Health",
+          52,
+          "48%"
+        ],
+        [
+          "Energy",
+          897,
+          "56%"
+        ],
+        [
+          "Transport",
+          676,
+          "68%"
+        ],
+        [
+          "Agriculture",
+          583,
+          "66%"
+        ],
+        [
+          "Technology",
+          622,
+          "69%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_188",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Météo",
+    "title": "Météo - Statistiques",
+    "image_filename": "exp_188.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          741,
+          "88%"
+        ],
+        [
+          "Santé",
+          185,
+          "79%"
+        ],
+        [
+          "Énergie",
+          329,
+          "46%"
+        ],
+        [
+          "Transport",
+          865,
+          "87%"
+        ],
+        [
+          "Agriculture",
+          762,
+          "72%"
+        ],
+        [
+          "Technologie",
+          926,
+          "94%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_192",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Customer Satisfaction",
+    "title": "Customer Satisfaction - Statistics",
+    "image_filename": "exp_192.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          370,
+          "71%"
+        ],
+        [
+          "Health",
+          291,
+          "77%"
+        ],
+        [
+          "Energy",
+          906,
+          "90%"
+        ],
+        [
+          "Transport",
+          78,
+          "75%"
+        ],
+        [
+          "Agriculture",
+          898,
+          "95%"
+        ],
+        [
+          "Technology",
+          614,
+          "59%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_195",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Logistics",
+    "title": "Logistics - Statistics",
+    "image_filename": "exp_195.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          657,
+          "71%"
+        ],
+        [
+          "Health",
+          526,
+          "48%"
+        ],
+        [
+          "Energy",
+          946,
+          "89%"
+        ],
+        [
+          "Transport",
+          192,
+          "56%"
+        ],
+        [
+          "Agriculture",
+          263,
+          "77%"
+        ],
+        [
+          "Technology",
+          833,
+          "91%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_198",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الإحصاء السكاني",
+    "title": "الإحصاء السكاني - إحصائيات",
+    "image_filename": "exp_198.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          904,
+          "84%"
+        ],
+        [
+          "الصحة",
+          651,
+          "93%"
+        ],
+        [
+          "الطاقة",
+          80,
+          "78%"
+        ],
+        [
+          "النقل",
+          57,
+          "86%"
+        ],
+        [
+          "الزراعة",
+          343,
+          "96%"
+        ],
+        [
+          "التكنولوجيا",
+          168,
+          "65%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_202",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Commerce électronique",
+    "title": "Commerce électronique - Statistiques",
+    "image_filename": "exp_202.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          789,
+          "95%"
+        ],
+        [
+          "Santé",
+          827,
+          "82%"
+        ],
+        [
+          "Énergie",
+          824,
+          "74%"
+        ],
+        [
+          "Transport",
+          716,
+          "49%"
+        ],
+        [
+          "Agriculture",
+          438,
+          "67%"
+        ],
+        [
+          "Technologie",
+          413,
+          "51%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_204",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Business",
+    "title": "Business - Statistics",
+    "image_filename": "exp_204.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          81,
+          "91%"
+        ],
+        [
+          "Health",
+          549,
+          "73%"
+        ],
+        [
+          "Energy",
+          417,
+          "56%"
+        ],
+        [
+          "Transport",
+          757,
+          "81%"
+        ],
+        [
+          "Agriculture",
+          385,
+          "56%"
+        ],
+        [
+          "Technology",
+          87,
+          "66%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_205",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Technologie",
+    "title": "Technologie - Statistiques",
+    "image_filename": "exp_205.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          489,
+          "94%"
+        ],
+        [
+          "Santé",
+          366,
+          "48%"
+        ],
+        [
+          "Énergie",
+          41,
+          "84%"
+        ],
+        [
+          "Transport",
+          376,
+          "67%"
+        ],
+        [
+          "Agriculture",
+          906,
+          "53%"
+        ],
+        [
+          "Technologie",
+          503,
+          "72%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_207",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Environment",
+    "title": "Environment - Statistics",
+    "image_filename": "exp_207.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          297,
+          "85%"
+        ],
+        [
+          "Health",
+          616,
+          "84%"
+        ],
+        [
+          "Energy",
+          897,
+          "85%"
+        ],
+        [
+          "Transport",
+          638,
+          "85%"
+        ],
+        [
+          "Agriculture",
+          304,
+          "76%"
+        ],
+        [
+          "Technology",
+          631,
+          "94%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_208",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Télécommunications",
+    "title": "Télécommunications - Statistiques",
+    "image_filename": "exp_208.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          416,
+          "90%"
+        ],
+        [
+          "Santé",
+          431,
+          "47%"
+        ],
+        [
+          "Énergie",
+          180,
+          "80%"
+        ],
+        [
+          "Transport",
+          595,
+          "60%"
+        ],
+        [
+          "Agriculture",
+          707,
+          "55%"
+        ],
+        [
+          "Technologie",
+          89,
+          "68%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_213",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الخدمات اللوجستية",
+    "title": "الخدمات اللوجستية - إحصائيات",
+    "image_filename": "exp_213.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          76,
+          "47%"
+        ],
+        [
+          "الصحة",
+          352,
+          "68%"
+        ],
+        [
+          "الطاقة",
+          675,
+          "84%"
+        ],
+        [
+          "النقل",
+          671,
+          "93%"
+        ],
+        [
+          "الزراعة",
+          834,
+          "53%"
+        ],
+        [
+          "التكنولوجيا",
+          618,
+          "78%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_214",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Weather",
+    "title": "Weather - Statistics",
+    "image_filename": "exp_214.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          520,
+          "47%"
+        ],
+        [
+          "Health",
+          337,
+          "74%"
+        ],
+        [
+          "Energy",
+          462,
+          "94%"
+        ],
+        [
+          "Transport",
+          394,
+          "72%"
+        ],
+        [
+          "Agriculture",
+          404,
+          "60%"
+        ],
+        [
+          "Technology",
+          846,
+          "77%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_216",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Production industrielle",
+    "title": "Production industrielle - Statistiques",
+    "image_filename": "exp_216.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          689,
+          "57%"
+        ],
+        [
+          "Santé",
+          901,
+          "53%"
+        ],
+        [
+          "Énergie",
+          94,
+          "87%"
+        ],
+        [
+          "Transport",
+          178,
+          "59%"
+        ],
+        [
+          "Agriculture",
+          564,
+          "82%"
+        ],
+        [
+          "Technologie",
+          460,
+          "45%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_218",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Technology",
+    "title": "Technology - Statistics",
+    "image_filename": "exp_218.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          235,
+          "58%"
+        ],
+        [
+          "Health",
+          93,
+          "89%"
+        ],
+        [
+          "Energy",
+          437,
+          "48%"
+        ],
+        [
+          "Transport",
+          600,
+          "83%"
+        ],
+        [
+          "Agriculture",
+          621,
+          "93%"
+        ],
+        [
+          "Technology",
+          513,
+          "62%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_221",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "التعليم",
+    "title": "التعليم - إحصائيات",
+    "image_filename": "exp_221.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          779,
+          "72%"
+        ],
+        [
+          "الصحة",
+          928,
+          "66%"
+        ],
+        [
+          "الطاقة",
+          867,
+          "83%"
+        ],
+        [
+          "النقل",
+          793,
+          "98%"
+        ],
+        [
+          "الزراعة",
+          800,
+          "94%"
+        ],
+        [
+          "التكنولوجيا",
+          939,
+          "69%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_223",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Logistics",
+    "title": "Logistics - Statistics",
+    "image_filename": "exp_223.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          848,
+          "78%"
+        ],
+        [
+          "Health",
+          421,
+          "65%"
+        ],
+        [
+          "Energy",
+          509,
+          "58%"
+        ],
+        [
+          "Transport",
+          869,
+          "90%"
+        ],
+        [
+          "Agriculture",
+          341,
+          "59%"
+        ],
+        [
+          "Technology",
+          515,
+          "57%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_225",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Tourisme",
+    "title": "Tourisme - Statistiques",
+    "image_filename": "exp_225.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          222,
+          "80%"
+        ],
+        [
+          "Santé",
+          42,
+          "75%"
+        ],
+        [
+          "Énergie",
+          475,
+          "47%"
+        ],
+        [
+          "Transport",
+          371,
+          "98%"
+        ],
+        [
+          "Agriculture",
+          125,
+          "85%"
+        ],
+        [
+          "Technologie",
+          30,
+          "59%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_231",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Logistique",
+    "title": "Logistique - Statistiques",
+    "image_filename": "exp_231.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          216,
+          "91%"
+        ],
+        [
+          "Santé",
+          701,
+          "83%"
+        ],
+        [
+          "Énergie",
+          668,
+          "82%"
+        ],
+        [
+          "Transport",
+          627,
+          "63%"
+        ],
+        [
+          "Agriculture",
+          265,
+          "53%"
+        ],
+        [
+          "Technologie",
+          332,
+          "59%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_233",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الصحة",
+    "title": "الصحة - إحصائيات",
+    "image_filename": "exp_233.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          797,
+          "68%"
+        ],
+        [
+          "الصحة",
+          855,
+          "80%"
+        ],
+        [
+          "الطاقة",
+          867,
+          "63%"
+        ],
+        [
+          "النقل",
+          147,
+          "65%"
+        ],
+        [
+          "الزراعة",
+          604,
+          "56%"
+        ],
+        [
+          "التكنولوجيا",
+          766,
+          "66%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_235",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الاتصالات",
+    "title": "الاتصالات - إحصائيات",
+    "image_filename": "exp_235.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          943,
+          "55%"
+        ],
+        [
+          "الصحة",
+          111,
+          "75%"
+        ],
+        [
+          "الطاقة",
+          211,
+          "93%"
+        ],
+        [
+          "النقل",
+          242,
+          "82%"
+        ],
+        [
+          "الزراعة",
+          698,
+          "53%"
+        ],
+        [
+          "التكنولوجيا",
+          60,
+          "84%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_239",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الأعمال",
+    "title": "الأعمال - إحصائيات",
+    "image_filename": "exp_239.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          40,
+          "77%"
+        ],
+        [
+          "الصحة",
+          333,
+          "96%"
+        ],
+        [
+          "الطاقة",
+          278,
+          "60%"
+        ],
+        [
+          "النقل",
+          139,
+          "93%"
+        ],
+        [
+          "الزراعة",
+          476,
+          "47%"
+        ],
+        [
+          "التكنولوجيا",
+          474,
+          "95%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_241",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Télécommunications",
+    "title": "Télécommunications - Statistiques",
+    "image_filename": "exp_241.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          762,
+          "61%"
+        ],
+        [
+          "Santé",
+          41,
+          "99%"
+        ],
+        [
+          "Énergie",
+          159,
+          "74%"
+        ],
+        [
+          "Transport",
+          891,
+          "92%"
+        ],
+        [
+          "Agriculture",
+          561,
+          "85%"
+        ],
+        [
+          "Technologie",
+          914,
+          "69%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_243",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Météo",
+    "title": "Météo - Statistiques",
+    "image_filename": "exp_243.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          614,
+          "50%"
+        ],
+        [
+          "Santé",
+          308,
+          "61%"
+        ],
+        [
+          "Énergie",
+          416,
+          "67%"
+        ],
+        [
+          "Transport",
+          600,
+          "70%"
+        ],
+        [
+          "Agriculture",
+          620,
+          "74%"
+        ],
+        [
+          "Technologie",
+          489,
+          "48%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_245",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Tourisme",
+    "title": "Tourisme - Statistiques",
+    "image_filename": "exp_245.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          589,
+          "71%"
+        ],
+        [
+          "Santé",
+          45,
+          "84%"
+        ],
+        [
+          "Énergie",
+          341,
+          "81%"
+        ],
+        [
+          "Transport",
+          290,
+          "77%"
+        ],
+        [
+          "Agriculture",
+          141,
+          "59%"
+        ],
+        [
+          "Technologie",
+          190,
+          "46%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_246",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "التعليم",
+    "title": "التعليم - إحصائيات",
+    "image_filename": "exp_246.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          897,
+          "75%"
+        ],
+        [
+          "الصحة",
+          308,
+          "48%"
+        ],
+        [
+          "الطاقة",
+          524,
+          "77%"
+        ],
+        [
+          "النقل",
+          834,
+          "72%"
+        ],
+        [
+          "الزراعة",
+          773,
+          "85%"
+        ],
+        [
+          "التكنولوجيا",
+          511,
+          "90%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_248",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "النقل",
+    "title": "النقل - إحصائيات",
+    "image_filename": "exp_248.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          575,
+          "53%"
+        ],
+        [
+          "الصحة",
+          366,
+          "60%"
+        ],
+        [
+          "الطاقة",
+          921,
+          "47%"
+        ],
+        [
+          "النقل",
+          522,
+          "81%"
+        ],
+        [
+          "الزراعة",
+          627,
+          "76%"
+        ],
+        [
+          "التكنولوجيا",
+          26,
+          "52%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_249",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "الإحصاء السكاني",
+    "title": "الإحصاء السكاني - إحصائيات",
+    "image_filename": "exp_249.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          694,
+          "50%"
+        ],
+        [
+          "الصحة",
+          504,
+          "69%"
+        ],
+        [
+          "الطاقة",
+          771,
+          "85%"
+        ],
+        [
+          "النقل",
+          668,
+          "87%"
+        ],
+        [
+          "الزراعة",
+          534,
+          "79%"
+        ],
+        [
+          "التكنولوجيا",
+          868,
+          "75%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_250",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Santé",
+    "title": "Santé - Statistiques",
+    "image_filename": "exp_250.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          806,
+          "98%"
+        ],
+        [
+          "Santé",
+          168,
+          "65%"
+        ],
+        [
+          "Énergie",
+          803,
+          "57%"
+        ],
+        [
+          "Transport",
+          319,
+          "80%"
+        ],
+        [
+          "Agriculture",
+          173,
+          "82%"
+        ],
+        [
+          "Technologie",
+          700,
+          "65%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_253",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Tourism",
+    "title": "Tourism - Statistics",
+    "image_filename": "exp_253.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          902,
+          "65%"
+        ],
+        [
+          "Health",
+          871,
+          "95%"
+        ],
+        [
+          "Energy",
+          308,
+          "82%"
+        ],
+        [
+          "Transport",
+          846,
+          "87%"
+        ],
+        [
+          "Agriculture",
+          746,
+          "75%"
+        ],
+        [
+          "Technology",
+          501,
+          "49%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_254",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Healthcare",
+    "title": "Healthcare - Statistics",
+    "image_filename": "exp_254.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          94,
+          "85%"
+        ],
+        [
+          "Health",
+          279,
+          "99%"
+        ],
+        [
+          "Energy",
+          400,
+          "81%"
+        ],
+        [
+          "Transport",
+          533,
+          "72%"
+        ],
+        [
+          "Agriculture",
+          715,
+          "55%"
+        ],
+        [
+          "Technology",
+          67,
+          "52%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_258",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Agriculture",
+    "title": "Agriculture - Statistiques",
+    "image_filename": "exp_258.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          632,
+          "78%"
+        ],
+        [
+          "Santé",
+          384,
+          "97%"
+        ],
+        [
+          "Énergie",
+          372,
+          "72%"
+        ],
+        [
+          "Transport",
+          21,
+          "81%"
+        ],
+        [
+          "Agriculture",
+          522,
+          "82%"
+        ],
+        [
+          "Technologie",
+          374,
+          "55%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_259",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "النقل",
+    "title": "النقل - إحصائيات",
+    "image_filename": "exp_259.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          428,
+          "74%"
+        ],
+        [
+          "الصحة",
+          661,
+          "86%"
+        ],
+        [
+          "الطاقة",
+          838,
+          "60%"
+        ],
+        [
+          "النقل",
+          949,
+          "87%"
+        ],
+        [
+          "الزراعة",
+          525,
+          "84%"
+        ],
+        [
+          "التكنولوجيا",
+          574,
+          "61%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_265",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "البحث العلمي",
+    "title": "البحث العلمي - إحصائيات",
+    "image_filename": "exp_265.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          673,
+          "78%"
+        ],
+        [
+          "الصحة",
+          542,
+          "75%"
+        ],
+        [
+          "الطاقة",
+          327,
+          "72%"
+        ],
+        [
+          "النقل",
+          803,
+          "62%"
+        ],
+        [
+          "الزراعة",
+          729,
+          "46%"
+        ],
+        [
+          "التكنولوجيا",
+          323,
+          "88%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_269",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Business",
+    "title": "Business - Statistics",
+    "image_filename": "exp_269.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          860,
+          "75%"
+        ],
+        [
+          "Health",
+          290,
+          "54%"
+        ],
+        [
+          "Energy",
+          283,
+          "62%"
+        ],
+        [
+          "Transport",
+          762,
+          "80%"
+        ],
+        [
+          "Agriculture",
+          92,
+          "47%"
+        ],
+        [
+          "Technology",
+          466,
+          "79%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_270",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "البحث العلمي",
+    "title": "البحث العلمي - إحصائيات",
+    "image_filename": "exp_270.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          685,
+          "54%"
+        ],
+        [
+          "الصحة",
+          168,
+          "65%"
+        ],
+        [
+          "الطاقة",
+          692,
+          "59%"
+        ],
+        [
+          "النقل",
+          411,
+          "57%"
+        ],
+        [
+          "الزراعة",
+          53,
+          "74%"
+        ],
+        [
+          "التكنولوجيا",
+          775,
+          "88%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_271",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "التكنولوجيا",
+    "title": "التكنولوجيا - إحصائيات",
+    "image_filename": "exp_271.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          598,
+          "46%"
+        ],
+        [
+          "الصحة",
+          187,
+          "57%"
+        ],
+        [
+          "الطاقة",
+          703,
+          "98%"
+        ],
+        [
+          "النقل",
+          456,
+          "53%"
+        ],
+        [
+          "الزراعة",
+          508,
+          "48%"
+        ],
+        [
+          "التكنولوجيا",
+          913,
+          "67%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_273",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Industrial Production",
+    "title": "Industrial Production - Statistics",
+    "image_filename": "exp_273.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          439,
+          "82%"
+        ],
+        [
+          "Health",
+          728,
+          "86%"
+        ],
+        [
+          "Energy",
+          443,
+          "48%"
+        ],
+        [
+          "Transport",
+          363,
+          "50%"
+        ],
+        [
+          "Agriculture",
+          35,
+          "54%"
+        ],
+        [
+          "Technology",
+          402,
+          "92%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_274",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Scientific Research",
+    "title": "Scientific Research - Statistics",
+    "image_filename": "exp_274.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          47,
+          "96%"
+        ],
+        [
+          "Health",
+          845,
+          "45%"
+        ],
+        [
+          "Energy",
+          901,
+          "97%"
+        ],
+        [
+          "Transport",
+          33,
+          "99%"
+        ],
+        [
+          "Agriculture",
+          850,
+          "59%"
+        ],
+        [
+          "Technology",
+          346,
+          "60%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_275",
+    "image_type": "tables",
+    "language": "fr",
+    "topic": "Agriculture",
+    "title": "Agriculture - Statistiques",
+    "image_filename": "exp_275.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Catégorie",
+        "Valeur",
+        "Pourcentage"
+      ],
+      "rows": [
+        [
+          "Éducation",
+          493,
+          "57%"
+        ],
+        [
+          "Santé",
+          40,
+          "60%"
+        ],
+        [
+          "Énergie",
+          741,
+          "80%"
+        ],
+        [
+          "Transport",
+          790,
+          "73%"
+        ],
+        [
+          "Agriculture",
+          414,
+          "90%"
+        ],
+        [
+          "Technologie",
+          39,
+          "75%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_279",
+    "image_type": "tables",
+    "language": "ar",
+    "topic": "رضا العملاء",
+    "title": "رضا العملاء - إحصائيات",
+    "image_filename": "exp_279.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "الفئة",
+        "القيمة",
+        "النسبة"
+      ],
+      "rows": [
+        [
+          "التعليم",
+          302,
+          "66%"
+        ],
+        [
+          "الصحة",
+          420,
+          "91%"
+        ],
+        [
+          "الطاقة",
+          148,
+          "60%"
+        ],
+        [
+          "النقل",
+          403,
+          "83%"
+        ],
+        [
+          "الزراعة",
+          595,
+          "74%"
+        ],
+        [
+          "التكنولوجيا",
+          472,
+          "72%"
+        ]
+      ]
+    }
+  },
+  {
+    "sample_id": "exp_280",
+    "image_type": "tables",
+    "language": "en",
+    "topic": "Healthcare",
+    "title": "Healthcare - Statistics",
+    "image_filename": "exp_280.png",
+    "source": "synthetic",
+    "split": "expansion",
+    "data": {
+      "columns": [
+        "Category",
+        "Value",
+        "Percentage"
+      ],
+      "rows": [
+        [
+          "Education",
+          914,
+          "49%"
+        ],
+        [
+          "Health",
+          746,
+          "60%"
+        ],
+        [
+          "Energy",
+          853,
+          "63%"
+        ],
+        [
+          "Transport",
+          815,
+          "65%"
+        ],
+        [
+          "Agriculture",
+          449,
+          "81%"
+        ],
+        [
+          "Technology",
+          179,
+          "54%"
+        ]
+      ]
+    }
+  }
+]

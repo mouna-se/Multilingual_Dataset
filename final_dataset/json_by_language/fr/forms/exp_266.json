@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_266",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Éducation",
+  "title": "Éducation - Formulaire",
+  "image_filename": "exp_266.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Jean Martin"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_308@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_308"
+      },
+      {
+        "label": "Date",
+        "value": "2026/03/13"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "82%"
+      }
+    ]
+  }
+}

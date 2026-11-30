@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_109",
+  "image_type": "forms",
+  "language": "fr",
+  "topic": "Technologie",
+  "title": "Technologie - Formulaire",
+  "image_filename": "exp_109.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "Nom",
+        "value": "Claire Dubois"
+      },
+      {
+        "label": "Adresse e-mail",
+        "value": "user_151@example.com"
+      },
+      {
+        "label": "Identifiant",
+        "value": "ID_151"
+      },
+      {
+        "label": "Date",
+        "value": "2026/07/28"
+      },
+      {
+        "label": "Statut",
+        "value": "Approuvé"
+      },
+      {
+        "label": "Taux d'achèvement",
+        "value": "73%"
+      }
+    ]
+  }
+}

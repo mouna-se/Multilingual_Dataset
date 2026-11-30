@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_247",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "الخدمات اللوجستية",
+  "title": "الخدمات اللوجستية - تحليل بياني",
+  "image_filename": "exp_247.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      54,
+      43,
+      30,
+      76,
+      20
+    ]
+  }
+}

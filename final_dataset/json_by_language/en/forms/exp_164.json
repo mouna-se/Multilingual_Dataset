@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_164",
+  "image_type": "forms",
+  "language": "en",
+  "topic": "Scientific Research",
+  "title": "Scientific Research - Form",
+  "image_filename": "exp_164.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "User Name",
+        "value": "Alex Morgan"
+      },
+      {
+        "label": "Email Address",
+        "value": "user_206@example.com"
+      },
+      {
+        "label": "Identifier",
+        "value": "ID_206"
+      },
+      {
+        "label": "Date",
+        "value": "2026/02/10"
+      },
+      {
+        "label": "Status",
+        "value": "Approved"
+      },
+      {
+        "label": "Completion Rate",
+        "value": "74%"
+      }
+    ]
+  }
+}

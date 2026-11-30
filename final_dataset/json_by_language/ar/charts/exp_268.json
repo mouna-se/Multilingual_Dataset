@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_268",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "الزراعة",
+  "title": "الزراعة - تحليل بياني",
+  "image_filename": "exp_268.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "bar",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      90,
+      28,
+      44,
+      53,
+      40
+    ]
+  }
+}

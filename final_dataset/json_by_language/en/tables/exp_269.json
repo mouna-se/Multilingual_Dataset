@@ -1,0 +1,49 @@
+{
+  "sample_id": "exp_269",
+  "image_type": "tables",
+  "language": "en",
+  "topic": "Business",
+  "title": "Business - Statistics",
+  "image_filename": "exp_269.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "columns": [
+      "Category",
+      "Value",
+      "Percentage"
+    ],
+    "rows": [
+      [
+        "Education",
+        860,
+        "75%"
+      ],
+      [
+        "Health",
+        290,
+        "54%"
+      ],
+      [
+        "Energy",
+        283,
+        "62%"
+      ],
+      [
+        "Transport",
+        762,
+        "80%"
+      ],
+      [
+        "Agriculture",
+        92,
+        "47%"
+      ],
+      [
+        "Technology",
+        466,
+        "79%"
+      ]
+    ]
+  }
+}

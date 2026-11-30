@@ -1,0 +1,49 @@
+{
+  "sample_id": "pilot_002",
+  "image_type": "tables",
+  "language": "fr",
+  "topic": "Santé",
+  "title": "Statistiques agricoles",
+  "image_filename": "pilot_002.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "columns": [
+      "Catégorie",
+      "Valeur",
+      "Pourcentage"
+    ],
+    "rows": [
+      [
+        "Éducation",
+        903,
+        "98%"
+      ],
+      [
+        "Santé",
+        889,
+        "55%"
+      ],
+      [
+        "Énergie",
+        77,
+        "92%"
+      ],
+      [
+        "Transport",
+        113,
+        "96%"
+      ],
+      [
+        "Agriculture",
+        106,
+        "87%"
+      ],
+      [
+        "Technologie",
+        389,
+        "99%"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_088",
+  "image_type": "forms",
+  "language": "en",
+  "topic": "Customer Satisfaction",
+  "title": "Customer Satisfaction - Form",
+  "image_filename": "exp_088.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "User Name",
+        "value": "John Carter"
+      },
+      {
+        "label": "Email Address",
+        "value": "user_130@example.com"
+      },
+      {
+        "label": "Identifier",
+        "value": "ID_130"
+      },
+      {
+        "label": "Date",
+        "value": "2026/07/09"
+      },
+      {
+        "label": "Status",
+        "value": "Approved"
+      },
+      {
+        "label": "Completion Rate",
+        "value": "88%"
+      }
+    ]
+  }
+}

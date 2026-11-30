@@ -1,0 +1,38 @@
+{
+  "sample_id": "exp_176",
+  "image_type": "forms",
+  "language": "ar",
+  "topic": "التجارة الإلكترونية",
+  "title": "التجارة الإلكترونية - استمارة",
+  "image_filename": "exp_176.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "fields": [
+      {
+        "label": "اسم المستخدم",
+        "value": "سارة علي"
+      },
+      {
+        "label": "البريد الإلكتروني",
+        "value": "user_218@example.com"
+      },
+      {
+        "label": "المعرّف",
+        "value": "ID_218"
+      },
+      {
+        "label": "التاريخ",
+        "value": "2026/03/04"
+      },
+      {
+        "label": "الحالة",
+        "value": "تمت الموافقة"
+      },
+      {
+        "label": "نسبة الإنجاز",
+        "value": "98%"
+      }
+    ]
+  }
+}

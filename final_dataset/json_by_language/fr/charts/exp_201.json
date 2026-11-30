@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_201",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Transport",
+  "title": "Transport - Analyse des données",
+  "image_filename": "exp_201.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      87,
+      60,
+      74,
+      26,
+      77
+    ]
+  }
+}

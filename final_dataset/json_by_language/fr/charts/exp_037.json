@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_037",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Environnement",
+  "title": "Environnement - Analyse des données",
+  "image_filename": "exp_037.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      38,
+      76,
+      64,
+      96,
+      40
+    ]
+  }
+}

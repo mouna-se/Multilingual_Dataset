@@ -1,0 +1,47 @@
+{
+  "sample_id": "exp_262",
+  "image_type": "charts",
+  "language": "ar",
+  "topic": "السياحة",
+  "title": "السياحة - تحليل بياني",
+  "image_filename": "exp_262.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "scatter",
+    "labels": [
+      "يناير",
+      "فبراير",
+      "مارس",
+      "أبريل",
+      "مايو"
+    ],
+    "values": [
+      37,
+      46,
+      74,
+      84,
+      77
+    ],
+    "x_values": [
+      8,
+      30,
+      86,
+      93,
+      40,
+      32,
+      75,
+      95
+    ],
+    "y_values": [
+      68,
+      22,
+      23,
+      84,
+      77,
+      32,
+      86,
+      109
+    ]
+  }
+}

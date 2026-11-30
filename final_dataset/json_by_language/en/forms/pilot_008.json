@@ -1,0 +1,38 @@
+{
+  "sample_id": "pilot_008",
+  "image_type": "forms",
+  "language": "en",
+  "topic": "Technology",
+  "title": "Service Evaluation Form",
+  "image_filename": "pilot_008.png",
+  "source": "synthetic",
+  "split": "pilot",
+  "data": {
+    "fields": [
+      {
+        "label": "User Name",
+        "value": "Alex Morgan"
+      },
+      {
+        "label": "Email Address",
+        "value": "user_8@example.com"
+      },
+      {
+        "label": "Identifier",
+        "value": "ID_008"
+      },
+      {
+        "label": "Date",
+        "value": "2026/06/13"
+      },
+      {
+        "label": "Status",
+        "value": "Approved"
+      },
+      {
+        "label": "Completion Rate",
+        "value": "68%"
+      }
+    ]
+  }
+}

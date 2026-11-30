@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_101",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Technologie",
+  "title": "Technologie - Analyse des données",
+  "image_filename": "exp_101.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "pie",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      43,
+      25,
+      22,
+      48,
+      38
+    ]
+  }
+}

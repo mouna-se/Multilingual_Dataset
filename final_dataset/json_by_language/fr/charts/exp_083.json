@@ -1,0 +1,27 @@
+{
+  "sample_id": "exp_083",
+  "image_type": "charts",
+  "language": "fr",
+  "topic": "Agriculture",
+  "title": "Agriculture - Analyse des données",
+  "image_filename": "exp_083.png",
+  "source": "synthetic",
+  "split": "expansion",
+  "data": {
+    "chart_type": "line",
+    "labels": [
+      "Jan",
+      "Fév",
+      "Mar",
+      "Avr",
+      "Mai"
+    ],
+    "values": [
+      51,
+      48,
+      96,
+      58,
+      92
+    ]
+  }
+}
